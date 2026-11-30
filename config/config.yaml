@@ -49,3 +49,18 @@ high_risk_mode_mix:       # where a high-risk location is planted
 mismatch_field_mix:       # what the application and certificate disagree on
   registration_number: 0.5
   address: 0.5
+
+
+dob_noise:                # how dates of birth are degraded when filed or listed
+  persons:
+    complete: 0.85
+    blank: 0.05
+    year_only: 0.05
+    typo: 0.05
+  sanctions:
+    complete: 0.85
+    year_only: 0.15
+lookalike_dob_mix:        # how a look-alike's date of birth relates to the sanctioned one
+  far: 0.5
+  same_year: 0.3
+  near_typo: 0.2

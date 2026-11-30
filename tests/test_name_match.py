@@ -1,9 +1,12 @@
 import numpy as np
 import pandas as pd
 
-from screener.name_match import NameScores, rule_a, rule_b, score_names, screened_people
+
 from screener.normalise import normalise_baseline, normalise_improved
 
+from screener.name_match import (
+    CONSISTENT, CONTRADICT, EXACT, UNKNOWN, NameScores,
+    dob_agreement, rule_a, rule_b, score_names, screened_people)
 
 def _tiny():
     return {
@@ -43,12 +46,21 @@ def test_improved_normalisation_beats_baseline_on_umlauts():
     assert better.scores[row, 1] > base.scores[row, 1]
 
 
-def test_rule_b_uses_date_of_birth_below_the_strong_score():
+def test_rule_b_asks_for_more_when_the_date_of_birth_is_weak():
     ns = NameScores(
-        people=pd.DataFrame({"person_id": ["P1", "P2"]}),
+        people=pd.DataFrame({"person_id": ["P1", "P2", "P3", "P4"]}),
         sanction_ids=["S1"],
-        scores=np.array([[60.0], [60.0]]),
-        dob_equal=np.array([[True], [False]]),
+        scores=np.array([[60.0], [60.0], [60.0], [75.0]]),
+        dob_class=np.array([[EXACT], [CONTRADICT], [UNKNOWN], [UNKNOWN]]),
     )
-    assert rule_a(ns, 50).tolist() == [True, True]
-    assert rule_b(ns, 50).tolist() == [True, False]
+    assert rule_a(ns, 50).tolist() == [True, True, True, True]
+    assert rule_b(ns, 50).tolist() == [True, False, False, True]
+
+
+def test_dob_agreement_levels():
+    assert dob_agreement("1962-02-20", "1962-02-20") == EXACT
+    assert dob_agreement("1962", "1962-02-20") == CONSISTENT
+    assert dob_agreement("1926-02-20", "1962-02-20") == CONSISTENT
+    assert dob_agreement("1962-02-20", "1971-05-05") == CONTRADICT
+    assert dob_agreement(float("nan"), "1962-02-20") == UNKNOWN
+    assert dob_agreement("", "1962") == UNKNOWN

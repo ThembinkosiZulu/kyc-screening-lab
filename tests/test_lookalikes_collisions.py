@@ -25,7 +25,7 @@ def test_lookalike_is_a_different_person():
         la = make_lookalike(entry, cfg, rng, names)
         assert la["full_name"] != entry["full_name"]
         assert la["full_name"] not in names
-        assert abs((la["date_of_birth"] - entry["date_of_birth"]).days) > 365
+        assert la["date_of_birth"] != entry["date_of_birth"]
         assert la["lookalike_of"] == entry["sanction_id"]
 
 

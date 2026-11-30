@@ -9,6 +9,7 @@ from generator.inject import Injector
 from generator.chains import plant_chains
 from generator.location_mismatch import plant_document_mismatches, plant_high_risk_locations
 import pandas as pd
+from generator.dob_noise import apply_dob_noise
 
 
 def main():
@@ -28,6 +29,8 @@ def main():
     plant_high_risk_locations(injector, tables, cfg, random.Random(f"{seed}-location"))
     plant_document_mismatches(injector, tables, cfg, random.Random(f"{seed}-mismatch"))
     persons, answer_key = injector.results()
+    persons, sanctions, answer_key = apply_dob_noise(
+    persons, sanctions, answer_key, cfg, random.Random(f"{seed}-dob"))
 
     # the detector only gets the columns the spec asks for
     tables["persons"] = persons[["person_id", "full_name", "date_of_birth", "country"]]

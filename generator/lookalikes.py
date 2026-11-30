@@ -4,6 +4,9 @@ from generator.variants import _has
 from rapidfuzz import fuzz
 
 from shared.normalise import normalise_name
+from datetime import date
+
+from generator.dob_noise import swap_adjacent_digits
 
 
 def _compose(culture, p):
@@ -20,6 +23,29 @@ def _compose(culture, p):
         return f"{given} {prefix}{family}" if prefix else f"{given} {family}"
     # german and south_african
     return f"{given} {prefix} {family}" if prefix else f"{given} {family}"
+
+
+def _lookalike_dob(true_dob, cfg, rng):
+    """Date of birth for a look-alike: far away, same year, or one digit slip away."""
+    modes = list(cfg["lookalike_dob_mix"].keys())
+    weights = list(cfg["lookalike_dob_mix"].values())
+    mode = rng.choices(modes, weights=weights, k=1)[0]
+
+    if mode == "same_year":
+        start = date(true_dob.year, 1, 1).toordinal()
+        for _ in range(200):
+            candidate = date.fromordinal(start + rng.randrange(365))
+            if abs((candidate - true_dob).days) > 30:
+                return candidate, mode
+    if mode == "near_typo":
+        text = swap_adjacent_digits(true_dob.isoformat(), rng, valid_only=True)
+        if text != true_dob.isoformat():
+            return date.fromisoformat(text), mode
+
+    candidate = _random_dob(rng)
+    while abs((candidate - true_dob).days) <= 365:
+        candidate = _random_dob(rng)
+    return candidate, "far"
 
 
 def make_lookalike(entry, cfg, rng, sanction_names):
@@ -51,9 +77,7 @@ def make_lookalike(entry, cfg, rng, sanction_names):
                                  processor=normalise_name) >= cfg["collision_max_similarity"]:
             continue
 
-        dob = _random_dob(rng)
-        while abs((dob - entry["date_of_birth"]).days) <= 365:
-            dob = _random_dob(rng)
+        dob, dob_mode = _lookalike_dob(entry["date_of_birth"], cfg, rng)
 
         return {
             **parts,
@@ -63,6 +87,7 @@ def make_lookalike(entry, cfg, rng, sanction_names):
             "country": rng.choice(cfg["low_risk_countries"]),
             "lookalike_of": entry["sanction_id"],
             "lookalike_kind": kind,
+            "dob_mode": dob_mode,
         }
 
     raise RuntimeError("Could not build a look-alike name")

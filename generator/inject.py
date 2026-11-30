@@ -129,6 +129,7 @@ class Injector:
                 "sanctioned_name": entry["full_name"],
                 "planted_name": la["full_name"],
                 "kind": la["lookalike_kind"],
+                "dob_mode": la["dob_mode"],
                 "role": self._role(pid),
             })
 
