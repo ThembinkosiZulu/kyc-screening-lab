@@ -1,6 +1,9 @@
 from generator.clean import _random_dob
 from generator.names import make_name
 from generator.variants import _has
+from rapidfuzz import fuzz
+
+from shared.normalise import normalise_name
 
 
 def _compose(culture, p):
@@ -43,6 +46,9 @@ def make_lookalike(entry, cfg, rng, sanction_names):
 
         full = _compose(culture, parts)
         if full == entry["full_name"] or full in sanction_names:
+            continue
+        if fuzz.token_sort_ratio(full, entry["full_name"],
+                                 processor=normalise_name) >= cfg["collision_max_similarity"]:
             continue
 
         dob = _random_dob(rng)

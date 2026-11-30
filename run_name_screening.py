@@ -1,12 +1,12 @@
 from evaluation.name_metrics import load_key, sweep
 from screener.data import load_data
 from screener.name_match import rule_a, rule_b, score_names
-from screener.normalise import normalise_baseline, normalise_improved
+from shared.normalise import normalise_name
 
 data = load_data()
 key = load_key()
 
-setups = {"baseline": normalise_baseline, "improved": normalise_improved}
+setups = {"shared": normalise_name}
 rules = {
     "A name only": (rule_a, range(30, 101)),
     "B name + DOB": (rule_b, range(30, 91)),

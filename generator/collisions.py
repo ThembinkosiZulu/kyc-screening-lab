@@ -1,13 +1,14 @@
-from rapidfuzz import fuzz, process, utils
+from rapidfuzz import fuzz, process
 
 from generator.names import make_name
+from shared.normalise import normalise_name
 
 
 def _worst_score(name, sanction_names):
     """Highest similarity between this name and any sanctions name."""
     match = process.extractOne(
         name, sanction_names,
-        scorer=fuzz.token_sort_ratio, processor=utils.default_process,
+        scorer=fuzz.token_sort_ratio, processor=normalise_name,
     )
     return match[1] if match else 0
 

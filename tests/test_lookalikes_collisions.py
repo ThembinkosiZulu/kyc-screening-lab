@@ -1,12 +1,14 @@
 import random
 
-from rapidfuzz import fuzz, process, utils
+from rapidfuzz import fuzz, process
 
 from generator.config import load_config
 from generator.clean import build_clean_dataset
 from generator.sanctions import build_sanctions_list
 from generator.lookalikes import make_lookalike
 from generator.collisions import fix_collisions
+
+from shared.normalise import normalise_name
 
 
 def _setup():
@@ -34,6 +36,6 @@ def test_collision_fix_leaves_no_close_names():
     names = sanctions["full_name"].tolist()
     for name in fixed["full_name"]:
         score = process.extractOne(
-            name, names, scorer=fuzz.token_sort_ratio, processor=utils.default_process
+            name, names, scorer=fuzz.token_sort_ratio, processor=normalise_name
         )[1]
         assert score < cfg["collision_max_similarity"]
