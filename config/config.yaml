@@ -6,11 +6,11 @@ n_periods: 52
 ownership_threshold_pct: 25
 
 rates:                    # share of companies receiving each flag
-  sanctions_match: 0.08
+  sanctions_match: 0.12
   hidden_owner: 0.10
   document_mismatch: 0.08
   high_risk_location: 0.07
-  look_alike: 0.08
+  look_alike: 0.12
   near_miss: 0.05
 
 allow_multi_flag: true
