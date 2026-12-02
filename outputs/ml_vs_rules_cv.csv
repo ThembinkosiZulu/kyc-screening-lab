@@ -1,0 +1,9 @@
+flag,method,tp,fp,fn,recall,precision
+sanctions_match,rules,46,57,2,0.9583333333333334,0.44660194174757284
+sanctions_match,ML,43,3,5,0.8958333333333334,0.9347826086956522
+hidden_owner,rules,22,0,18,0.55,1.0
+hidden_owner,ML,38,9,2,0.95,0.8085106382978723
+document_mismatch,rules,32,0,0,1.0,1.0
+document_mismatch,ML,29,0,3,0.90625,1.0
+high_risk_location,rules,28,0,0,1.0,1.0
+high_risk_location,ML,28,0,0,1.0,1.0

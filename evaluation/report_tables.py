@@ -100,7 +100,7 @@ def recall_by_period(alerts, key, companies, evasion_period, block=4):
             rows.append({
                 "flag": flag,
                 "phase": "from evasion period" if period >= evasion_period else "before evasion",
-                "block_start": (period - 1) // block * block + 1,
+                "block_start": max(1, (period - evasion_period) // block * block + evasion_period),
                 "caught": (r.company_id, _subject(r)) in alerted,
             })
     df = pd.DataFrame(rows)
