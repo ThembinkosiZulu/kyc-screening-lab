@@ -83,16 +83,21 @@ def rule_a(ns, threshold):
     return ns.scores.max(axis=1) >= threshold
 
 
-def rule_b(ns, threshold, step=10):
-    """Name plus date of birth. The weaker the date-of-birth evidence,
-    the higher the name score that is needed:
+def rule_b_mask(ns, threshold, step=10):
+    """People x sanctions entries: True where the name score is high enough for
+    the strength of the date-of-birth evidence.
       exact date of birth:           threshold
       same year or one digit slip:   threshold + step
       date of birth missing:         threshold + 2 * step
-      date of birth contradicts:     never alert"""
+      date of birth contradicts:     never"""
     needed = np.select(
         [ns.dob_class == EXACT, ns.dob_class == CONSISTENT, ns.dob_class == UNKNOWN],
         [threshold, threshold + step, threshold + 2 * step],
         default=np.inf,
     )
-    return (ns.scores >= needed).any(axis=1)
+    return ns.scores >= needed
+
+
+def rule_b(ns, threshold, step=10):
+    """Name plus date of birth: alert if any sanctions entry passes."""
+    return rule_b_mask(ns, threshold, step).any(axis=1)
