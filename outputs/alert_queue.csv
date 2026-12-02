@@ -192,3 +192,31 @@ AL-00190,CO-000350,high_risk_location,CO-000350,"CO-000350 is registered in Belm
 AL-00191,CO-000360,high_risk_location,CO-000360,"CO-000360 is registered in Zavria (high-risk), the client itself",48
 AL-00192,CO-000366,high_risk_location,CO-000366,"CO-000366 is registered in Belmara (high-risk), the client itself",2
 AL-00193,CO-000400,high_risk_location,CO-000400,"CO-000587 is registered in Tessolia (high-risk), 3 link(s) above the client",36
+AL-00194,CO-000036,untraceable_structure,CO-000036,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",36
+AL-00195,CO-000041,untraceable_structure,CO-000041,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",41
+AL-00196,CO-000042,untraceable_structure,CO-000042,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",42
+AL-00197,CO-000080,untraceable_structure,CO-000080,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",28
+AL-00198,CO-000084,untraceable_structure,CO-000084,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",32
+AL-00199,CO-000091,untraceable_structure,CO-000091,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",39
+AL-00200,CO-000101,untraceable_structure,CO-000101,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",49
+AL-00201,CO-000103,untraceable_structure,CO-000103,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",51
+AL-00202,CO-000135,untraceable_structure,CO-000135,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",31
+AL-00203,CO-000139,untraceable_structure,CO-000139,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",35
+AL-00204,CO-000190,untraceable_structure,CO-000190,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",34
+AL-00205,CO-000192,untraceable_structure,CO-000192,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",36
+AL-00206,CO-000196,untraceable_structure,CO-000196,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",40
+AL-00207,CO-000204,untraceable_structure,CO-000204,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",48
+AL-00208,CO-000242,untraceable_structure,CO-000242,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",34
+AL-00209,CO-000245,untraceable_structure,CO-000245,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",37
+AL-00210,CO-000255,untraceable_structure,CO-000255,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",47
+AL-00211,CO-000256,untraceable_structure,CO-000256,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",48
+AL-00212,CO-000258,untraceable_structure,CO-000258,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",50
+AL-00213,CO-000291,untraceable_structure,CO-000291,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",31
+AL-00214,CO-000292,untraceable_structure,CO-000292,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",32
+AL-00215,CO-000299,untraceable_structure,CO-000299,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",39
+AL-00216,CO-000303,untraceable_structure,CO-000303,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",43
+AL-00217,CO-000307,untraceable_structure,CO-000307,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",47
+AL-00218,CO-000310,untraceable_structure,CO-000310,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",50
+AL-00219,CO-000346,untraceable_structure,CO-000346,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",34
+AL-00220,CO-000351,untraceable_structure,CO-000351,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",39
+AL-00221,CO-000400,untraceable_structure,CO-000400,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",36

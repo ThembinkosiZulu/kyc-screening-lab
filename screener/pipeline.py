@@ -5,6 +5,7 @@ from screener import settings
 from screener.name_match import CONSISTENT, EXACT, UNKNOWN, rule_b_mask, score_names
 from screener.ownership_trace import build_graph, hidden_owner_alerts
 from shared.normalise import normalise_name
+from screener.evasion import untraceable_clients
 
 ALERT_COLUMNS = ["company_id", "flag_type", "subject_id", "reason"]
 
@@ -120,8 +121,19 @@ def run_pipeline(data):
         ownership_alerts(graph, clients),
         document_alerts(data, clients),
         location_alerts(data, graph, clients),
+        untraced_alerts(graph, clients),
     ], ignore_index=True)
 
     alerts["period"] = alerts["company_id"].map(companies.set_index("company_id")["period"])
     alerts.insert(0, "alert_id", [f"AL-{i + 1:05d}" for i in range(len(alerts))])
     return alerts
+
+def untraced_alerts(graph, clients):
+    """Operational signal: the ownership chain is deeper than the tracer can follow."""
+    found = untraceable_clients(graph, clients, settings.DEPTH_CAP)
+    return pd.DataFrame({
+        "company_id": found["company_id"],
+        "flag_type": "untraceable_structure",
+        "subject_id": found["company_id"],
+        "reason": found["reason"],
+    }, columns=ALERT_COLUMNS)
