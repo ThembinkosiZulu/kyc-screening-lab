@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 
 from evaluation.evaluate_all import evaluate_alerts
@@ -44,3 +45,5 @@ check = evasion_check(alerts, key, companies, settings.DEPTH_CAP)
 print("\n4. EVASION EVENT DETECTION")
 for name, value in check.items():
     print(f"   {name}: {value}")
+
+Path("outputs/evasion_check.json").write_text(json.dumps(check, default=int))

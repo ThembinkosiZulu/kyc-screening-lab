@@ -1,3 +1,7 @@
+from pathlib import Path
+
+import pandas as pd
+
 from evaluation.name_metrics import load_key, sweep
 from screener.data import load_data
 from screener.name_match import rule_a, rule_b, score_names
@@ -37,3 +41,9 @@ for (label, rule_name), df in results.items():
           f"look-alike false alarms {best['lookalike_false_alarms']:.3f} | "
           f"other false alarms {int(best['other_false_alarms'])} | "
           f"precision {best['precision']:.3f}")
+
+sweep_all = pd.concat(
+    [df.assign(rule=rule_name) for (label, rule_name), df in results.items()],
+    ignore_index=True)
+Path("outputs").mkdir(exist_ok=True)
+sweep_all.to_csv("outputs/name_threshold_sweep.csv", index=False)
