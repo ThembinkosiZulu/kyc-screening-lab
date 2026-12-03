@@ -19,9 +19,10 @@ def swap_adjacent_digits(iso, rng, valid_only=False):
     return iso
 
 
-def degrade_dob(value, mix, rng):
-    """Return (text, kind) for one date of birth."""
-    kind = rng.choices(list(mix.keys()), weights=list(mix.values()), k=1)[0]
+def degrade_dob(value, mix, rng, kind=None):
+    """Return (text, kind) for one date of birth. `kind` can be forced."""
+    if kind is None:
+        kind = rng.choices(list(mix.keys()), weights=list(mix.values()), k=1)[0]
     iso = value.isoformat()
     if kind == "blank":
         return "", kind
@@ -31,14 +32,26 @@ def degrade_dob(value, mix, rng):
         return swap_adjacent_digits(iso, rng), kind
     return iso, "complete"
 
+def _exact_kinds(n, mix, rng):
+    """A shuffled list of n damage kinds that follows the mix as closely as possible."""
+    kinds = []
+    for kind, share in mix.items():
+        kinds += [kind] * int(share * n)
+    while len(kinds) < n:
+        kinds.append(rng.choices(list(mix.keys()), weights=list(mix.values()), k=1)[0])
+    rng.shuffle(kinds)
+    return kinds
 
 def apply_dob_noise(persons, sanctions, key, cfg, rng):
     """Make filed and listed dates of birth messy, and record it in the answer key."""
     persons, sanctions = persons.copy(), sanctions.copy()
 
+    match_ids = key.loc[key["flag_type"] == "sanctions_match", "person_id"].tolist()
+    forced = dict(zip(match_ids, _exact_kinds(len(match_ids), cfg["dob_noise"]["persons"], rng)))
+
     person_text, person_kind = [], {}
     for pid, value in zip(persons["person_id"], persons["date_of_birth"]):
-        text, kind = degrade_dob(value, cfg["dob_noise"]["persons"], rng)
+        text, kind = degrade_dob(value, cfg["dob_noise"]["persons"], rng, forced.get(pid))
         person_text.append(text)
         person_kind[pid] = kind
     persons["date_of_birth"] = person_text

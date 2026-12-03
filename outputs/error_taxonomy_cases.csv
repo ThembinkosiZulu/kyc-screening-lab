@@ -1,71 +1,68 @@
 flag,outcome,company_id,subject_id,reason
 sanctions_match,missed,CO-000017,PE-000047,name changed too much (score below the name threshold)
 sanctions_match,missed,CO-000241,PE-000744,name changed too much (score below the name threshold)
-sanctions_match,false_alarm,CO-000003,PE-000008,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000005,PE-000016,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000010,PE-000029,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000022,PE-000063,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000022,PE-000059,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000024,PE-000071,clean person: close name and a consistent date of birth
 sanctions_match,false_alarm,CO-000027,PE-000079,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000028,PE-000081,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000043,PE-000126,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000049,PE-000143,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000054,PE-000160,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000037,PE-000105,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000040,PE-000116,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000061,PE-000182,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000068,PE-000202,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000071,PE-000205,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000080,PE-000237,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000081,PE-000241,clean person: close name and a consistent date of birth
 sanctions_match,false_alarm,CO-000082,PE-000243,clean person: close name and a consistent date of birth
+sanctions_match,false_alarm,CO-000089,PE-000268,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000093,PE-000278,look-alike (trap) flagged
-sanctions_match,false_alarm,CO-000103,PE-000312,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000111,PE-000336,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000111,PE-000337,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000112,PE-000340,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000115,PE-000345,clean person: close name and a consistent date of birth
 sanctions_match,false_alarm,CO-000126,PE-000384,clean person: close name and a consistent date of birth
 sanctions_match,false_alarm,CO-000142,PE-000435,clean person: close name and a consistent date of birth
 sanctions_match,false_alarm,CO-000145,PE-000443,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000159,PE-000484,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000161,PE-000491,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000162,PE-000495,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000162,PE-000496,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000163,PE-000497,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000166,PE-000504,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000167,PE-000508,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000172,PE-000519,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000172,PE-000522,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000173,PE-000523,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000188,PE-000578,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000195,PE-000598,look-alike (trap) flagged
-sanctions_match,false_alarm,CO-000199,PE-000610,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000182,PE-000558,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000189,PE-000580,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000203,PE-000623,clean person: close name and a consistent date of birth
 sanctions_match,false_alarm,CO-000206,PE-000636,look-alike (trap) flagged
 sanctions_match,false_alarm,CO-000206,PE-000638,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000217,PE-000675,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000233,PE-000719,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000211,PE-000656,clean person: close name and a consistent date of birth
+sanctions_match,false_alarm,CO-000212,PE-000659,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000227,PE-000700,clean person: close name and a consistent date of birth
+sanctions_match,false_alarm,CO-000230,PE-000710,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000233,PE-000718,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000234,PE-000720,clean person: close name and a consistent date of birth
+sanctions_match,false_alarm,CO-000242,PE-000747,clean person: close name and a consistent date of birth
 sanctions_match,false_alarm,CO-000242,PE-000749,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000257,PE-000792,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000263,PE-000814,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000265,PE-000822,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000265,PE-000823,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000253,PE-000783,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000261,PE-000807,look-alike (trap) flagged
 sanctions_match,false_alarm,CO-000277,PE-000857,clean person: close name and a consistent date of birth
+sanctions_match,false_alarm,CO-000278,PE-000862,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000281,PE-000872,look-alike (trap) flagged
 sanctions_match,false_alarm,CO-000281,PE-000873,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000284,PE-000883,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000282,PE-000876,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000290,PE-000901,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000303,PE-000938,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000303,PE-000940,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000305,PE-000950,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000315,PE-000976,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000298,PE-000927,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000302,PE-000937,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000312,PE-000970,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000316,PE-000980,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000318,PE-000984,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000322,PE-001001,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000333,PE-001032,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000337,PE-001047,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000319,PE-000989,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000329,PE-001021,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000346,PE-001081,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000348,PE-001090,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000349,PE-001094,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000355,PE-001114,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000357,PE-001122,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000361,PE-001133,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000357,PE-001119,look-alike (trap) flagged
+sanctions_match,false_alarm,CO-000358,PE-001123,clean person: close name and a consistent date of birth
+sanctions_match,false_alarm,CO-000360,PE-001130,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000364,PE-001145,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000371,PE-001170,clean person: close name and a missing date of birth
-sanctions_match,false_alarm,CO-000372,PE-001175,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000374,PE-001178,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000366,PE-001156,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000370,PE-001167,clean person: close name and a missing date of birth
+sanctions_match,false_alarm,CO-000372,PE-001175,clean person: close name and a missing date of birth
 sanctions_match,false_alarm,CO-000381,PE-001195,clean person: close name and a consistent date of birth
-sanctions_match,false_alarm,CO-000385,PE-001211,look-alike (trap) flagged
-sanctions_match,false_alarm,CO-000389,PE-001222,clean person: close name and a missing date of birth
 hidden_owner,missed,CO-000291,PE-001258,chain deeper than the tracing cap
 hidden_owner,missed,CO-000204,PE-001266,chain deeper than the tracing cap
 hidden_owner,missed,CO-000292,PE-001271,chain deeper than the tracing cap

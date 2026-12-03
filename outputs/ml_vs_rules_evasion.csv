@@ -1,9 +1,10 @@
 flag,method,test_positives,tp,fp,fn,recall,precision
 sanctions_match,rules,23,22,24,1,0.9565217391304348,0.4782608695652174
 sanctions_match,ML,23,18,1,5,0.782608695652174,0.9473684210526315
+hidden_owner,rules + untraceable signal,18,18,10,0,1.0,0.6428571428571429
 hidden_owner,rules,18,0,0,18,0.0,
 hidden_owner,ML,18,18,8,0,1.0,0.6923076923076923
 document_mismatch,rules,16,16,0,0,1.0,1.0
-document_mismatch,ML,16,13,0,3,0.8125,1.0
+document_mismatch,ML,16,15,0,1,0.9375,1.0
 high_risk_location,rules,16,16,0,0,1.0,1.0
 high_risk_location,ML,16,10,0,6,0.625,1.0

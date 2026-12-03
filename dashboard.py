@@ -63,7 +63,7 @@ with tab1:
 with tab2:
     st.subheader("Recall per block of periods")
     long = blocks.melt("block_start", var_name="flag", value_name="recall").dropna()
-    line = alt.Chart(long).mark_line(point=True).encode(
+    line = alt.Chart(long).mark_line(point=True, interpolate="step-after").encode(
         x=alt.X("block_start:Q", title="Period (first period of each 4-period block)"),
         y=alt.Y("recall:Q", scale=alt.Scale(domain=[0, 1])),
         color="flag:N")

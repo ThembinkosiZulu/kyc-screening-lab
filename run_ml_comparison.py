@@ -35,13 +35,24 @@ after = period >= cfg["evasion_period"]
 cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
 
 cv_rows, time_rows, importances = [], [], {}
+probs = {}
 for flag in FLAGS:
     planted = set(key.loc[(key["flag_type"] == flag) & key["is_red_flag"], "company_id"])
     y = X.index.isin(planted)
     rules = X.index.isin(set(alerts.loc[alerts["flag_type"] == flag, "company_id"]))
 
+    if flag == "hidden_owner":
+        combined = X.index.isin(set(alerts.loc[
+            alerts["flag_type"].isin(["hidden_owner", "untraceable_structure"]), "company_id"]))
+        cv_rows.append({"flag": flag, "method": "rules + untraceable signal",
+                        **scores(y, combined)})
+        time_rows.append({"flag": flag, "method": "rules + untraceable signal",
+                          "test_positives": int(y[after].sum()),
+                          **scores(y[after], combined[after])})
+
     # test 1: every prediction comes from a model that never saw that company
     prob = cross_val_predict(new_model(), X, y, cv=cv, method="predict_proba")[:, 1]
+    probs[flag] = (y, prob)
     for who, pred in [("rules", rules), ("ML", prob >= 0.5)]:
         cv_rows.append({"flag": flag, "method": who, **scores(y, pred)})
 
@@ -70,3 +81,10 @@ print("\n3. WHAT THE ML MODEL RELIES ON (top 3 features per flag)")
 for flag, imp in importances.items():
     print(f"\n{flag}")
     print(imp.round(3).to_string())
+
+print("\n4. ML AT DIFFERENT PROBABILITY THRESHOLDS (5-fold, company level)")
+rows = []
+for flag, (y, prob) in probs.items():
+    for t in [0.1, 0.2, 0.3, 0.4, 0.5]:
+        rows.append({"flag": flag, "prob_threshold": t, **scores(y, prob >= t)})
+print(pd.DataFrame(rows).round(3).to_string(index=False))
