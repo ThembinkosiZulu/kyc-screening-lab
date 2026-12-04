@@ -20,6 +20,10 @@ def validate(cfg):
                           ("sanctions", cfg["dob_noise"]["sanctions"]),
                           ("lookalike", cfg["lookalike_dob_mix"])]:
         assert abs(sum(mix.values()) - 1.0) < 1e-9, f"DOB mix for {mix_name} must sum to 1"
+    hh = cfg["harmless_holdings"]
+    assert 0 <= hh["share"] <= 1, "harmless holding share must be between 0 and 1"
+    assert abs(sum(hh["levels"].values()) - 1.0) < 1e-9, "harmless holding levels must sum to 1"
+    assert 0 < hh["stake_pct"][0] <= hh["stake_pct"][1] < 100, "bad harmless holding stake range"    
 
     for flag, rate in cfg["rates"].items():
         assert 0 <= rate <= 1, f"rate for {flag} must be between 0 and 1"

@@ -1,21 +1,21 @@
 alert_id,company_id,flag_type,subject_id,reason,period
-AL-00001,CO-000003,sanctions_match,PE-000010,Diego Martíaz Sánchez resembles sanctions entry SL-0164 'Diego Martínez Sánchez' (name score 93; date of birth is consistent (same year or one digit slip)),3
-AL-00002,CO-000005,sanctions_match,PE-000016,Zhang Jun resembles sanctions entry SL-0161 'Huang Hua' (name score 67; date of birth is consistent (same year or one digit slip)),5
+AL-00001,CO-000002,sanctions_match,PE-000005,Hans Koch resembles sanctions entry SL-0171 'Jonas von der Koch' (name score 74; date of birth is consistent (same year or one digit slip)),2
+AL-00002,CO-000003,sanctions_match,PE-000010,Diego Martíaz Sánchez resembles sanctions entry SL-0164 'Diego Martínez Sánchez' (name score 93; date of birth matches exactly),3
 AL-00003,CO-000014,sanctions_match,PE-000041,Ahnde Farouk resembles sanctions entry SL-0075 'Ahmed Farouk' (name score 83; date of birth matches exactly),14
 AL-00004,CO-000022,sanctions_match,PE-000059,Lena von Weber resembles sanctions entry SL-0011 'Lena von der Wagner' (name score 76; date of birth missing on one side),22
-AL-00005,CO-000024,sanctions_match,PE-000071,Lucía Martínez Navarro resembles sanctions entry SL-0299 'Lucía Martínez Ortega' (name score 74; date of birth is consistent (same year or one digit slip)),24
+AL-00005,CO-000025,sanctions_match,PE-000075,Zhou Xiao resembles sanctions entry SL-0300 'Zhou Minghao' (name score 76; date of birth is consistent (same year or one digit slip)),25
 AL-00006,CO-000026,sanctions_match,PE-000077,Felix Fischer resembles sanctions entry SL-0280 'Felix Fischer' (name score 100; date of birth matches exactly),26
 AL-00007,CO-000027,sanctions_match,PE-000079,Ana Navarro Torres resembles sanctions entry SL-0110 'María Torres Romero' (name score 70; date of birth is consistent (same year or one digit slip)),27
 AL-00008,CO-000033,sanctions_match,PE-000095,B. van der Merwe resembles sanctions entry SL-0099 'Bongani van der Merwe' (name score 70; date of birth matches exactly),33
 AL-00009,CO-000037,sanctions_match,PE-000105,Markus Strauß resembles sanctions entry SL-0230 'Hans zu Strauß' (name score 77; date of birth missing on one side),37
 AL-00010,CO-000040,sanctions_match,PE-000116,Fatima Al-Rahman resembles sanctions entry SL-0160 'Fatima Hassan' (name score 77; date of birth missing on one side),40
 AL-00011,CO-000052,sanctions_match,PE-000155,Wang Yanming resembles sanctions entry SL-0035 'Wang Yanming' (name score 100; date of birth missing on one side),52
-AL-00012,CO-000057,sanctions_match,PE-000168,Laila Al-Haddad resembles sanctions entry SL-0015 'Layla Al-Haddad' (name score 92; date of birth is consistent (same year or one digit slip)),5
-AL-00013,CO-000061,sanctions_match,PE-000182,Ana García Torres resembles sanctions entry SL-0167 'Ana Pérez García' (name score 79; date of birth missing on one side),9
-AL-00014,CO-000067,sanctions_match,PE-000197,Lau Weihao resembles sanctions entry SL-0208 'Liu Weihao' (name score 90; date of birth matches exactly),15
-AL-00015,CO-000068,sanctions_match,PE-000202,Wang Weiming resembles sanctions entry SL-0035 'Wang Yanming' (name score 75; date of birth missing on one side),16
-AL-00016,CO-000069,sanctions_match,PE-000203,Mokoena Bongani resembles sanctions entry SL-0101 'Bongani Mokoena' (name score 100; date of birth is consistent (same year or one digit slip)),17
-AL-00017,CO-000071,sanctions_match,PE-000205,Heidi von Wagner resembles sanctions entry SL-0297 'Ingrid Wagner' (name score 72; date of birth is consistent (same year or one digit slip)),19
+AL-00012,CO-000053,sanctions_match,PE-000157,Layla Hassan resembles sanctions entry SL-0029 'Samira Al-Hassan' (name score 72; date of birth is consistent (same year or one digit slip)),1
+AL-00013,CO-000057,sanctions_match,PE-000168,Laila Al-Haddad resembles sanctions entry SL-0015 'Layla Al-Haddad' (name score 92; date of birth matches exactly),5
+AL-00014,CO-000061,sanctions_match,PE-000182,Ana García Torres resembles sanctions entry SL-0167 'Ana Pérez García' (name score 79; date of birth missing on one side),9
+AL-00015,CO-000067,sanctions_match,PE-000197,Lau Weihao resembles sanctions entry SL-0208 'Liu Weihao' (name score 90; date of birth matches exactly),15
+AL-00016,CO-000068,sanctions_match,PE-000202,Wang Weiming resembles sanctions entry SL-0035 'Wang Yanming' (name score 75; date of birth missing on one side),16
+AL-00017,CO-000069,sanctions_match,PE-000203,Mokoena Bongani resembles sanctions entry SL-0101 'Bongani Mokoena' (name score 100; date of birth matches exactly),17
 AL-00018,CO-000078,sanctions_match,PE-000230,Heidi Strauß resembles sanctions entry SL-0198 'Heidi Strauß' (name score 100; date of birth matches exactly),26
 AL-00019,CO-000081,sanctions_match,PE-000241,Carlos Ortega Torres resembles sanctions entry SL-0209 'Carlos Torres Fernández' (name score 74; date of birth is consistent (same year or one digit slip)),29
 AL-00020,CO-000082,sanctions_match,PE-000243,Zhang Leiting resembles sanctions entry SL-0050 'Zhang Qiangting' (name score 79; date of birth is consistent (same year or one digit slip)),30
@@ -25,16 +25,16 @@ AL-00023,CO-000095,sanctions_match,PE-000286,Felix von der Berg resembles sancti
 AL-00024,CO-000097,sanctions_match,PE-000290,Lee Fang resembles sanctions entry SL-0136 'Li Fang' (name score 80; date of birth matches exactly),45
 AL-00025,CO-000106,sanctions_match,PE-000323,Wang Huajun resembles sanctions entry SL-0191 'Wang Huajun' (name score 100; date of birth matches exactly),2
 AL-00026,CO-000108,sanctions_match,PE-000329,Ingri von der Koch resembles sanctions entry SL-0057 'Ingrid von der Koch' (name score 95; date of birth matches exactly),4
-AL-00027,CO-000115,sanctions_match,PE-000345,Chen Qiangyan resembles sanctions entry SL-0048 'Chen Qiang' (name score 87; date of birth is consistent (same year or one digit slip)),11
-AL-00028,CO-000126,sanctions_match,PE-000384,Chen Xiao resembles sanctions entry SL-0019 'Chen Weiyan' (name score 70; date of birth is consistent (same year or one digit slip)),22
-AL-00029,CO-000129,sanctions_match,PE-000392,Fangwei Li resembles sanctions entry SL-0073 'Li Fangwei' (name score 100; date of birth matches exactly),25
-AL-00030,CO-000133,sanctions_match,PE-000403,Markus Becker resembles sanctions entry SL-0181 'Markus Becker' (name score 100; date of birth matches exactly),29
-AL-00031,CO-000136,sanctions_match,PE-000417,Diego Ruiz Torres resembles sanctions entry SL-0018 'Diego Ruiz Torres' (name score 100; date of birth matches exactly),32
+AL-00027,CO-000129,sanctions_match,PE-000392,Fangwei Li resembles sanctions entry SL-0073 'Li Fangwei' (name score 100; date of birth matches exactly),25
+AL-00028,CO-000133,sanctions_match,PE-000403,Markus Becker resembles sanctions entry SL-0181 'Markus Becker' (name score 100; date of birth matches exactly),29
+AL-00029,CO-000136,sanctions_match,PE-000417,Diego Ruiz Torres resembles sanctions entry SL-0018 'Diego Ruiz Torres' (name score 100; date of birth matches exactly),32
+AL-00030,CO-000137,sanctions_match,PE-000421,Sipho Nkosi resembles sanctions entry SL-0254 'Sipho Naidoo' (name score 70; date of birth is consistent (same year or one digit slip)),33
+AL-00031,CO-000139,sanctions_match,PE-000426,Wu Ting resembles sanctions entry SL-0289 'Xu Tingwei' (name score 71; date of birth is consistent (same year or one digit slip)),35
 AL-00032,CO-000142,sanctions_match,PE-000435,Ibrahim Hassan resembles sanctions entry SL-0030 'Hassan Karim' (name score 77; date of birth is consistent (same year or one digit slip)),38
-AL-00033,CO-000143,sanctions_match,PE-000438,Zhou Minghao resembles sanctions entry SL-0300 'Zhou Minghao' (name score 100; date of birth matches exactly),39
-AL-00034,CO-000145,sanctions_match,PE-000443,Hassan Farouk resembles sanctions entry SL-0010 'Fatima Al-Farouk' (name score 69; date of birth is consistent (same year or one digit slip)),41
-AL-00035,CO-000150,sanctions_match,PE-000456,Lukas Müller resembles sanctions entry SL-0255 'Lukas Müller' (name score 100; date of birth is consistent (same year or one digit slip)),46
-AL-00036,CO-000153,sanctions_match,PE-000465,Willem Khmualo resembles sanctions entry SL-0109 'Willem Khumalo' (name score 93; date of birth matches exactly),49
+AL-00033,CO-000143,sanctions_match,PE-000438,Zhou Minghao resembles sanctions entry SL-0300 'Zhou Minghao' (name score 100; date of birth is consistent (same year or one digit slip)),39
+AL-00034,CO-000150,sanctions_match,PE-000456,Lukas Müller resembles sanctions entry SL-0255 'Lukas Müller' (name score 100; date of birth is consistent (same year or one digit slip)),46
+AL-00035,CO-000153,sanctions_match,PE-000464,Li Jing resembles sanctions entry SL-0135 'Li Jun' (name score 77; date of birth is consistent (same year or one digit slip)),49
+AL-00036,CO-000153,sanctions_match,PE-000465,Willem Khmualo resembles sanctions entry SL-0109 'Willem Khumalo' (name score 93; date of birth is consistent (same year or one digit slip)),49
 AL-00037,CO-000157,sanctions_match,PE-000478,Ahmed Al-Faruk resembles sanctions entry SL-0175 'Ahmed Al-Farouk' (name score 96; date of birth is consistent (same year or one digit slip)),1
 AL-00038,CO-000161,sanctions_match,PE-000491,Stefan Weber resembles sanctions entry SL-0066 'Stefan Wagner' (name score 80; date of birth missing on one side),5
 AL-00039,CO-000162,sanctions_match,PE-000495,Lukas Weber resembles sanctions entry SL-0084 'Hans Weber' (name score 76; date of birth missing on one side),6
@@ -42,43 +42,43 @@ AL-00040,CO-000162,sanctions_match,PE-000496,Samira Al-Nasser resembles sanction
 AL-00041,CO-000163,sanctions_match,PE-000497,Zhang Jingfang resembles sanctions entry SL-0058 'Zhang Xiaofang' (name score 79; date of birth missing on one side),7
 AL-00042,CO-000166,sanctions_match,PE-000504,Xu Hao resembles sanctions entry SL-0063 'Sun Hao' (name score 77; date of birth missing on one side),10
 AL-00043,CO-000167,sanctions_match,PE-000508,Mohammed Al-Karim resembles sanctions entry SL-0195 'Mohammed Al-Aziz' (name score 81; date of birth missing on one side),11
-AL-00044,CO-000172,sanctions_match,PE-000519,Elena López Pérez resembles sanctions entry SL-0121 'Elena Gómez Romero' (name score 69; date of birth is consistent (same year or one digit slip)),16
-AL-00045,CO-000179,sanctions_match,PE-000549,Khalid Rahman resembles sanctions entry SL-0082 'Khalid Rahman' (name score 100; date of birth is consistent (same year or one digit slip)),23
-AL-00046,CO-000182,sanctions_match,PE-000558,Ibrahim Mansour resembles sanctions entry SL-0120 'Ibrahim Khoury' (name score 76; date of birth missing on one side),26
-AL-00047,CO-000183,sanctions_match,PE-000559,Carmen Martínez Fernández resembles sanctions entry SL-0295 'Carmen Martínez Fernández' (name score 100; date of birth matches exactly),27
-AL-00048,CO-000186,sanctions_match,PE-000568,Ortega Fernández Pablo resembles sanctions entry SL-0028 'Pablo Ortega Fernández' (name score 100; date of birth matches exactly),30
+AL-00044,CO-000179,sanctions_match,PE-000549,Khalid Rahman resembles sanctions entry SL-0082 'Khalid Rahman' (name score 100; date of birth is consistent (same year or one digit slip)),23
+AL-00045,CO-000182,sanctions_match,PE-000558,Ibrahim Mansour resembles sanctions entry SL-0120 'Ibrahim Khoury' (name score 76; date of birth missing on one side),26
+AL-00046,CO-000183,sanctions_match,PE-000559,Carmen Martínez Fernández resembles sanctions entry SL-0295 'Carmen Martínez Fernández' (name score 100; date of birth matches exactly),27
+AL-00047,CO-000186,sanctions_match,PE-000568,Ortega Fernández Pablo resembles sanctions entry SL-0028 'Pablo Ortega Fernández' (name score 100; date of birth is consistent (same year or one digit slip)),30
+AL-00048,CO-000188,sanctions_match,PE-000578,Markus Müller resembles sanctions entry SL-0197 'Greta Müller' (name score 67; date of birth is consistent (same year or one digit slip)),32
 AL-00049,CO-000189,sanctions_match,PE-000580,Carmen Fernández Torres resembles sanctions entry SL-0209 'Carlos Torres Fernández' (name score 87; date of birth missing on one side),33
-AL-00050,CO-000196,sanctions_match,PE-000602,F. Schmidt resembles sanctions entry SL-0227 'Felix Schmidt' (name score 82; date of birth matches exactly),40
-AL-00051,CO-000201,sanctions_match,PE-000619,Mooena Zanele resembles sanctions entry SL-0052 'Zanele Mokoena' (name score 96; date of birth matches exactly),45
-AL-00052,CO-000203,sanctions_match,PE-000623,Palesa Nkosi resembles sanctions entry SL-0047 'Palesa Mokoena' (name score 69; date of birth is consistent (same year or one digit slip)),47
-AL-00053,CO-000206,sanctions_match,PE-000636,Bongani Venter resembles sanctions entry SL-0101 'Bongani Mokoena' (name score 69; date of birth is consistent (same year or one digit slip)),50
-AL-00054,CO-000206,sanctions_match,PE-000638,Javier Ruiz Torres resembles sanctions entry SL-0236 'Diego Torres Martínez' (name score 67; date of birth is consistent (same year or one digit slip)),50
-AL-00055,CO-000211,sanctions_match,PE-000656,Ana Ortega Torres resembles sanctions entry SL-0108 'Pablo Torres Ortega' (name score 72; date of birth is consistent (same year or one digit slip)),3
-AL-00056,CO-000212,sanctions_match,PE-000659,Layla Al-Hassan resembles sanctions entry SL-0015 'Layla Al-Haddad' (name score 75; date of birth missing on one side),4
-AL-00057,CO-000223,sanctions_match,PE-000691,Xu Tinng resembles sanctions entry SL-0286 'Xu Ting' (name score 93; date of birth matches exactly),15
-AL-00058,CO-000227,sanctions_match,PE-000700,Anna Becker resembles sanctions entry SL-0118 'Anna Richter' (name score 70; date of birth is consistent (same year or one digit slip)),19
-AL-00059,CO-000230,sanctions_match,PE-000710,Javier Martínez Torres resembles sanctions entry SL-0236 'Diego Torres Martínez' (name score 84; date of birth missing on one side),22
-AL-00060,CO-000233,sanctions_match,PE-000718,Samira Al-Karim resembles sanctions entry SL-0259 'Samira Al-Aziz' (name score 78; date of birth missing on one side),25
-AL-00061,CO-000234,sanctions_match,PE-000720,Jonas Richter resembles sanctions entry SL-0148 'Markus Richter' (name score 74; date of birth is consistent (same year or one digit slip)),26
-AL-00062,CO-000237,sanctions_match,PE-000730,Pablo Navarro Torrse resembles sanctions entry SL-0194 'Pablo Navarro Torres' (name score 95; date of birth is consistent (same year or one digit slip)),29
-AL-00063,CO-000242,sanctions_match,PE-000747,Omar Karim resembles sanctions entry SL-0291 'Layla Al-Karim' (name score 67; date of birth is consistent (same year or one digit slip)),34
-AL-00064,CO-000242,sanctions_match,PE-000749,Yang Weiming resembles sanctions entry SL-0247 'Zhang Wei' (name score 67; date of birth is consistent (same year or one digit slip)),34
+AL-00050,CO-000196,sanctions_match,PE-000601,Ahmed Al-Saleh resembles sanctions entry SL-0293 'Amira Al-Saleh' (name score 73; date of birth is consistent (same year or one digit slip)),40
+AL-00051,CO-000196,sanctions_match,PE-000602,F. Schmidt resembles sanctions entry SL-0227 'Felix Schmidt' (name score 82; date of birth matches exactly),40
+AL-00052,CO-000200,sanctions_match,PE-000618,Zhang Hualei resembles sanctions entry SL-0232 'Yang Hua' (name score 70; date of birth is consistent (same year or one digit slip)),44
+AL-00053,CO-000201,sanctions_match,PE-000619,Mooena Zanele resembles sanctions entry SL-0052 'Zanele Mokoena' (name score 96; date of birth matches exactly),45
+AL-00054,CO-000203,sanctions_match,PE-000623,Palesa Nkosi resembles sanctions entry SL-0047 'Palesa Mokoena' (name score 69; date of birth is consistent (same year or one digit slip)),47
+AL-00055,CO-000206,sanctions_match,PE-000636,Bongani Venter resembles sanctions entry SL-0016 'Bongani Sithole' (name score 69; date of birth is consistent (same year or one digit slip)),50
+AL-00056,CO-000211,sanctions_match,PE-000656,Ana Ortega Torres resembles sanctions entry SL-0108 'Pablo Torres Ortega' (name score 72; date of birth is consistent (same year or one digit slip)),3
+AL-00057,CO-000212,sanctions_match,PE-000659,Layla Al-Hassan resembles sanctions entry SL-0015 'Layla Al-Haddad' (name score 75; date of birth missing on one side),4
+AL-00058,CO-000223,sanctions_match,PE-000691,Xu Tinng resembles sanctions entry SL-0286 'Xu Ting' (name score 93; date of birth matches exactly),15
+AL-00059,CO-000227,sanctions_match,PE-000700,Anna Becker resembles sanctions entry SL-0118 'Anna Richter' (name score 70; date of birth is consistent (same year or one digit slip)),19
+AL-00060,CO-000230,sanctions_match,PE-000710,Javier Martínez Torres resembles sanctions entry SL-0236 'Diego Torres Martínez' (name score 84; date of birth missing on one side),22
+AL-00061,CO-000233,sanctions_match,PE-000718,Samira Al-Karim resembles sanctions entry SL-0259 'Samira Al-Aziz' (name score 78; date of birth missing on one side),25
+AL-00062,CO-000235,sanctions_match,PE-000725,Wang Jinghua resembles sanctions entry SL-0232 'Yang Hua' (name score 70; date of birth is consistent (same year or one digit slip)),27
+AL-00063,CO-000237,sanctions_match,PE-000730,Pablo Navarro Torrse resembles sanctions entry SL-0194 'Pablo Navarro Torres' (name score 95; date of birth is consistent (same year or one digit slip)),29
+AL-00064,CO-000242,sanctions_match,PE-000747,Omar Karim resembles sanctions entry SL-0291 'Layla Al-Karim' (name score 67; date of birth is consistent (same year or one digit slip)),34
 AL-00065,CO-000253,sanctions_match,PE-000783,Lucía García Torres resembles sanctions entry SL-0276 'Lucía Ruiz García' (name score 78; date of birth missing on one side),45
-AL-00066,CO-000256,sanctions_match,PE-000791,Lukes Muller resembles sanctions entry SL-0255 'Lukas Müller' (name score 88; date of birth is consistent (same year or one digit slip)),48
-AL-00067,CO-000260,sanctions_match,PE-000805,Markus zu Hoffmanm resembles sanctions entry SL-0273 'Markus zu Hoffmann' (name score 93; date of birth is consistent (same year or one digit slip)),52
-AL-00068,CO-000261,sanctions_match,PE-000807,Greta von der Berg resembles sanctions entry SL-0146 'Greta von Becker' (name score 82; date of birth missing on one side),1
-AL-00069,CO-000262,sanctions_match,PE-000809,Markus Webber resembles sanctions entry SL-0023 'Markus Weber' (name score 96; date of birth matches exactly),2
-AL-00070,CO-000268,sanctions_match,PE-000827,Greta von der Bekel resembles sanctions entry SL-0206 'Greta von der Becker' (name score 87; date of birth matches exactly),8
-AL-00071,CO-000270,sanctions_match,PE-000834,Elena Sáncez García resembles sanctions entry SL-0004 'Elena Sánchez García' (name score 97; date of birth matches exactly),10
-AL-00072,CO-000275,sanctions_match,PE-000852,L. Pérez resembles sanctions entry SL-0102 'Lucía Pérez Ruiz' (name score 61; date of birth matches exactly),15
-AL-00073,CO-000277,sanctions_match,PE-000857,Ibrahim Farouk resembles sanctions entry SL-0267 'Ibrahim Aziz' (name score 69; date of birth is consistent (same year or one digit slip)),17
-AL-00074,CO-000278,sanctions_match,PE-000862,Katrin Schmidt resembles sanctions entry SL-0039 'Anna Schmidt' (name score 77; date of birth missing on one side),18
-AL-00075,CO-000281,sanctions_match,PE-000872,Willem Nkosi resembles sanctions entry SL-0109 'Willem Khumalo' (name score 69; date of birth is consistent (same year or one digit slip)),21
-AL-00076,CO-000281,sanctions_match,PE-000873,Pablo Navarro Pérez resembles sanctions entry SL-0194 'Pablo Navarro Torres' (name score 82; date of birth missing on one side),21
-AL-00077,CO-000282,sanctions_match,PE-000875,Markuz Becker resembles sanctions entry SL-0181 'Markus Becker' (name score 92; date of birth matches exactly),22
-AL-00078,CO-000282,sanctions_match,PE-000876,Wang Ming resembles sanctions entry SL-0022 'Wang Ting' (name score 89; date of birth missing on one side),22
-AL-00079,CO-000288,sanctions_match,PE-000894,Chen H. resembles sanctions entry SL-0153 'Chen Hua' (name score 86; date of birth matches exactly),28
-AL-00080,CO-000290,sanctions_match,PE-000901,Noor Saleh resembles sanctions entry SL-0074 'Omar Saleh' (name score 80; date of birth is consistent (same year or one digit slip)),30
+AL-00066,CO-000254,sanctions_match,PE-000786,Wu Lei resembles sanctions entry SL-0072 'Wang Lei' (name score 71; date of birth is consistent (same year or one digit slip)),46
+AL-00067,CO-000256,sanctions_match,PE-000791,Lukes Muller resembles sanctions entry SL-0255 'Lukas Müller' (name score 88; date of birth is consistent (same year or one digit slip)),48
+AL-00068,CO-000260,sanctions_match,PE-000805,Markus zu Hoffmanm resembles sanctions entry SL-0273 'Markus zu Hoffmann' (name score 93; date of birth matches exactly),52
+AL-00069,CO-000261,sanctions_match,PE-000807,Greta von der Berg resembles sanctions entry SL-0146 'Greta von Becker' (name score 82; date of birth missing on one side),1
+AL-00070,CO-000262,sanctions_match,PE-000809,Markus Webber resembles sanctions entry SL-0023 'Markus Weber' (name score 96; date of birth matches exactly),2
+AL-00071,CO-000268,sanctions_match,PE-000827,Greta von der Bekel resembles sanctions entry SL-0206 'Greta von der Becker' (name score 87; date of birth matches exactly),8
+AL-00072,CO-000270,sanctions_match,PE-000834,Elena Sáncez García resembles sanctions entry SL-0004 'Elena Sánchez García' (name score 97; date of birth matches exactly),10
+AL-00073,CO-000272,sanctions_match,PE-000838,Xu Wei resembles sanctions entry SL-0289 'Xu Tingwei' (name score 75; date of birth is consistent (same year or one digit slip)),12
+AL-00074,CO-000275,sanctions_match,PE-000852,L. Pérez resembles sanctions entry SL-0102 'Lucía Pérez Ruiz' (name score 61; date of birth matches exactly),15
+AL-00075,CO-000278,sanctions_match,PE-000862,Katrin Schmidt resembles sanctions entry SL-0039 'Anna Schmidt' (name score 77; date of birth missing on one side),18
+AL-00076,CO-000281,sanctions_match,PE-000872,Willem Nkosi resembles sanctions entry SL-0109 'Willem Khumalo' (name score 69; date of birth is consistent (same year or one digit slip)),21
+AL-00077,CO-000281,sanctions_match,PE-000873,Pablo Navarro Pérez resembles sanctions entry SL-0194 'Pablo Navarro Torres' (name score 82; date of birth missing on one side),21
+AL-00078,CO-000282,sanctions_match,PE-000875,Markuz Becker resembles sanctions entry SL-0181 'Markus Becker' (name score 92; date of birth matches exactly),22
+AL-00079,CO-000282,sanctions_match,PE-000876,Wang Ming resembles sanctions entry SL-0022 'Wang Ting' (name score 89; date of birth missing on one side),22
+AL-00080,CO-000288,sanctions_match,PE-000894,Chen H. resembles sanctions entry SL-0153 'Chen Hua' (name score 86; date of birth matches exactly),28
 AL-00081,CO-000298,sanctions_match,PE-000927,Diego Martínez Romero resembles sanctions entry SL-0211 'Diego Pérez Romero' (name score 82; date of birth missing on one side),38
 AL-00082,CO-000302,sanctions_match,PE-000937,Felix Richter resembles sanctions entry SL-0280 'Felix Fischer' (name score 85; date of birth missing on one side),42
 AL-00083,CO-000305,sanctions_match,PE-000948,B. du Pllessis resembles sanctions entry SL-0235 'Bongani du Plessis' (name score 72; date of birth is consistent (same year or one digit slip)),45
@@ -89,131 +89,130 @@ AL-00087,CO-000317,sanctions_match,PE-000983,Fatima Hadded resembles sanctions e
 AL-00088,CO-000319,sanctions_match,PE-000989,Markus Schmidt resembles sanctions entry SL-0296 'Hans von der Schmidt' (name score 77; date of birth missing on one side),7
 AL-00089,CO-000320,sanctions_match,PE-000993,Thabo Nkosii resembles sanctions entry SL-0042 'Thabo Nkosi' (name score 96; date of birth matches exactly),8
 AL-00090,CO-000329,sanctions_match,PE-001021,Zhang Hao resembles sanctions entry SL-0081 'Zhang Haojun' (name score 86; date of birth missing on one side),17
-AL-00091,CO-000336,sanctions_match,PE-001044,Zhaang Jingxiao resembles sanctions entry SL-0134 'Zhang Jingxiao' (name score 97; date of birth is consistent (same year or one digit slip)),24
-AL-00092,CO-000340,sanctions_match,PE-001056,Marruks Fischer resembles sanctions entry SL-0094 'Markus Fischer' (name score 90; date of birth is consistent (same year or one digit slip)),28
-AL-00093,CO-000346,sanctions_match,PE-001081,Zhou Qiang resembles sanctions entry SL-0071 'Zhou Qianghua' (name score 87; date of birth missing on one side),34
-AL-00094,CO-000348,sanctions_match,PE-001090,Mohammed Al-Hassan resembles sanctions entry SL-0030 'Hassan Karim' (name score 67; date of birth is consistent (same year or one digit slip)),36
-AL-00095,CO-000354,sanctions_match,PE-001109,Wang Weihua resembles sanctions entry SL-0282 'Wang Weihua' (name score 100; date of birth matches exactly),42
-AL-00096,CO-000355,sanctions_match,PE-001113,Ingrid Koch resembles sanctions entry SL-0040 'Ingrid Koch' (name score 100; date of birth matches exactly),43
-AL-00097,CO-000355,sanctions_match,PE-001114,Ibrahim Al-Farouk resembles sanctions entry SL-0010 'Fatima Al-Farouk' (name score 74; date of birth is consistent (same year or one digit slip)),43
+AL-00091,CO-000332,sanctions_match,PE-001030,Lucía López Ruiz resembles sanctions entry SL-0276 'Lucía Ruiz García' (name score 67; date of birth is consistent (same year or one digit slip)),20
+AL-00092,CO-000336,sanctions_match,PE-001044,Zhaang Jingxiao resembles sanctions entry SL-0134 'Zhang Jingxiao' (name score 97; date of birth is consistent (same year or one digit slip)),24
+AL-00093,CO-000340,sanctions_match,PE-001056,Marruks Fischer resembles sanctions entry SL-0094 'Markus Fischer' (name score 90; date of birth is consistent (same year or one digit slip)),28
+AL-00094,CO-000346,sanctions_match,PE-001081,Zhou Qiang resembles sanctions entry SL-0071 'Zhou Qianghua' (name score 87; date of birth missing on one side),34
+AL-00095,CO-000348,sanctions_match,PE-001090,Mohammed Al-Hassan resembles sanctions entry SL-0030 'Hassan Karim' (name score 67; date of birth is consistent (same year or one digit slip)),36
+AL-00096,CO-000354,sanctions_match,PE-001109,Wang Weihua resembles sanctions entry SL-0282 'Wang Weihua' (name score 100; date of birth matches exactly),42
+AL-00097,CO-000355,sanctions_match,PE-001113,Ingrid Koch resembles sanctions entry SL-0040 'Ingrid Koch' (name score 100; date of birth matches exactly),43
 AL-00098,CO-000357,sanctions_match,PE-001119,Lukas von der Berg resembles sanctions entry SL-0185 'Lukas Berg' (name score 100; date of birth missing on one side),45
 AL-00099,CO-000358,sanctions_match,PE-001123,Zhao Qiang resembles sanctions entry SL-0284 'Zhou Ting' (name score 74; date of birth is consistent (same year or one digit slip)),46
 AL-00100,CO-000360,sanctions_match,PE-001130,Wang Haolei resembles sanctions entry SL-0072 'Wang Lei' (name score 84; date of birth missing on one side),48
-AL-00101,CO-000364,sanctions_match,PE-001145,Yang Hualei resembles sanctions entry SL-0161 'Huang Hua' (name score 70; date of birth is consistent (same year or one digit slip)),52
-AL-00102,CO-000366,sanctions_match,PE-001156,Elena Torres Pérez resembles sanctions entry SL-0122 'Elena Pérez Romero' (name score 78; date of birth missing on one side),2
-AL-00103,CO-000370,sanctions_match,PE-001167,Liu Yan resembles sanctions entry SL-0258 'Liu Yanlei' (name score 82; date of birth missing on one side),6
-AL-00104,CO-000372,sanctions_match,PE-001175,Lena zu Fischer resembles sanctions entry SL-0210 'Jonas Fischer' (name score 80; date of birth missing on one side),8
-AL-00105,CO-000380,sanctions_match,PE-001194,Wnag Yanting resembles sanctions entry SL-0095 'Wang Yanting' (name score 92; date of birth matches exactly),16
-AL-00106,CO-000381,sanctions_match,PE-001195,Omar Hassan resembles sanctions entry SL-0030 'Hassan Karim' (name score 78; date of birth is consistent (same year or one digit slip)),17
-AL-00107,CO-000390,sanctions_match,PE-001226,N. Mansuur resembles sanctions entry SL-0137 'Noor Mansour' (name score 76; date of birth matches exactly),26
-AL-00108,CO-000391,sanctions_match,PE-001228,I. Bekker resembles sanctions entry SL-0149 'Ingrid Becker' (name score 67; date of birth is consistent (same year or one digit slip)),27
-AL-00109,CO-000018,hidden_owner,PE-001391,PE-001391 owns 31.1% of CO-000018 through 3 ownership links (PE-001391 -> CO-000503 -> CO-000504 -> CO-000018) but is not declared as an owner,18
-AL-00110,CO-000022,hidden_owner,PE-001397,PE-001397 owns 35.8% of CO-000022 through 4 ownership links (PE-001397 -> CO-000507 -> CO-000508 -> CO-000509 -> CO-000022) but is not declared as an owner,22
-AL-00111,CO-000054,hidden_owner,PE-001422,PE-001422 owns 31.6% of CO-000054 through 4 ownership links (PE-001422 -> CO-000526 -> CO-000527 -> CO-000528 -> CO-000054) but is not declared as an owner,2
-AL-00112,CO-000055,hidden_owner,PE-001401,PE-001401 owns 51.0% of CO-000055 through 2 ownership links (PE-001401 -> CO-000510 -> CO-000055) but is not declared as an owner,3
-AL-00113,CO-000065,hidden_owner,PE-001388,PE-001388 owns 54.5% of CO-000065 through 3 ownership links (PE-001388 -> CO-000501 -> CO-000502 -> CO-000065) but is not declared as an owner,13
-AL-00114,CO-000109,hidden_owner,PE-001372,PE-001372 owns 56.6% of CO-000109 through 3 ownership links (PE-001372 -> CO-000489 -> CO-000490 -> CO-000109) but is not declared as an owner,5
-AL-00115,CO-000118,hidden_owner,PE-001340,PE-001340 owns 47.3% of CO-000118 through 3 ownership links (PE-001340 -> CO-000464 -> CO-000465 -> CO-000118) but is not declared as an owner,14
-AL-00116,CO-000127,hidden_owner,PE-001370,PE-001370 owns 54.1% of CO-000127 through 2 ownership links (PE-001370 -> CO-000488 -> CO-000127) but is not declared as an owner,23
-AL-00117,CO-000160,hidden_owner,PE-001337,PE-001337 owns 35.0% of CO-000160 through 3 ownership links (PE-001337 -> CO-000462 -> CO-000463 -> CO-000160) but is not declared as an owner,4
-AL-00118,CO-000164,hidden_owner,PE-001264,PE-001264 owns 46.4% of CO-000164 through 2 ownership links (PE-001264 -> CO-000406 -> CO-000164) but is not declared as an owner,8
-AL-00119,CO-000173,hidden_owner,PE-001403,PE-001403 owns 41.3% of CO-000173 through 3 ownership links (PE-001403 -> CO-000511 -> CO-000512 -> CO-000173) but is not declared as an owner,17
-AL-00120,CO-000218,hidden_owner,PE-001309,PE-001309 owns 33.6% of CO-000218 through 3 ownership links (PE-001309 -> CO-000441 -> CO-000442 -> CO-000218) but is not declared as an owner,10
-AL-00121,CO-000221,hidden_owner,PE-001281,PE-001281 owns 37.6% of CO-000221 through 4 ownership links (PE-001281 -> CO-000419 -> CO-000420 -> CO-000421 -> CO-000221) but is not declared as an owner,13
-AL-00122,CO-000226,hidden_owner,PE-001412,PE-001412 owns 52.5% of CO-000226 through 4 ownership links (PE-001412 -> CO-000518 -> CO-000519 -> CO-000520 -> CO-000226) but is not declared as an owner,18
-AL-00123,CO-000229,hidden_owner,PE-001329,PE-001329 owns 43.9% of CO-000229 through 4 ownership links (PE-001329 -> CO-000456 -> CO-000457 -> CO-000458 -> CO-000229) but is not declared as an owner,21
-AL-00124,CO-000274,hidden_owner,PE-001333,PE-001333 owns 30.3% of CO-000274 through 4 ownership links (PE-001333 -> CO-000459 -> CO-000460 -> CO-000461 -> CO-000274) but is not declared as an owner,14
-AL-00125,CO-000323,hidden_owner,PE-001305,PE-001305 owns 54.4% of CO-000323 through 4 ownership links (PE-001305 -> CO-000438 -> CO-000439 -> CO-000440 -> CO-000323) but is not declared as an owner,11
-AL-00126,CO-000330,hidden_owner,PE-001285,PE-001285 owns 53.6% of CO-000330 through 2 ownership links (PE-001285 -> CO-000422 -> CO-000330) but is not declared as an owner,18
-AL-00127,CO-000338,hidden_owner,PE-001394,PE-001394 owns 58.2% of CO-000338 through 3 ownership links (PE-001394 -> CO-000505 -> CO-000506 -> CO-000338) but is not declared as an owner,26
-AL-00128,CO-000370,hidden_owner,PE-001277,PE-001277 owns 33.4% of CO-000370 through 4 ownership links (PE-001277 -> CO-000416 -> CO-000417 -> CO-000418 -> CO-000370) but is not declared as an owner,6
-AL-00129,CO-000377,hidden_owner,PE-001322,PE-001322 owns 53.8% of CO-000377 through 2 ownership links (PE-001322 -> CO-000451 -> CO-000377) but is not declared as an owner,13
-AL-00130,CO-000378,hidden_owner,PE-001380,PE-001380 owns 44.0% of CO-000378 through 3 ownership links (PE-001380 -> CO-000495 -> CO-000496 -> CO-000378) but is not declared as an owner,14
-AL-00131,CO-000001,document_mismatch,CO-000001,"Application and certificate disagree on address (292 Hill Street, Northgate vs 309 Hill Street, Northgate)",1
-AL-00132,CO-000032,document_mismatch,CO-000032,Application and certificate disagree on registration number (FAKE-CAS-195522 vs FAKE-CAS-915522),32
-AL-00133,CO-000035,document_mismatch,CO-000035,Application and certificate disagree on registration number (FAKE-NOR-866387 vs FAKE-NOR-686387),35
-AL-00134,CO-000044,document_mismatch,CO-000044,Application and certificate disagree on registration number (FAKE-VEL-789870 vs FAKE-VEL-879870),44
-AL-00135,CO-000049,document_mismatch,CO-000049,"Application and certificate disagree on address (11 Bridge Street, Stonebridge vs 11 Bridge Street, Eastport)",49
-AL-00136,CO-000051,document_mismatch,CO-000051,Application and certificate disagree on registration number (FAKE-DUN-933434 vs FAKE-DUN-934334),51
-AL-00137,CO-000064,document_mismatch,CO-000064,"Application and certificate disagree on address (232 Garden Street, Highmoor vs 85 Garden Street, Highmoor)",12
-AL-00138,CO-000073,document_mismatch,CO-000073,"Application and certificate disagree on address (716 Church Street, Highmoor vs 716 Church Street, Lakeview)",21
-AL-00139,CO-000086,document_mismatch,CO-000086,"Application and certificate disagree on address (322 Bridge Street, Northgate vs 698 Bridge Street, Northgate)",34
-AL-00140,CO-000088,document_mismatch,CO-000088,Application and certificate disagree on registration number (FAKE-VEL-006447 vs FAKE-VEL-006474),36
-AL-00141,CO-000092,document_mismatch,CO-000092,"Application and certificate disagree on address (403 Garden Street, Eastport vs 499 Garden Street, Eastport)",40
-AL-00142,CO-000111,document_mismatch,CO-000111,Application and certificate disagree on registration number (FAKE-VEL-215343 vs FAKE-VEL-215334),7
-AL-00143,CO-000116,document_mismatch,CO-000116,Application and certificate disagree on registration number (FAKE-DUN-620165 vs FAKE-DUN-621065),12
-AL-00144,CO-000125,document_mismatch,CO-000125,"Application and certificate disagree on address (876 Church Street, Eastport vs 876 Church Street, Lakeview)",21
-AL-00145,CO-000126,document_mismatch,CO-000126,"Application and certificate disagree on address (334 Bridge Street, Northgate vs 334 Bridge Street, Stonebridge)",22
-AL-00146,CO-000135,document_mismatch,CO-000135,Application and certificate disagree on registration number (FAKE-ELB-400662 vs FAKE-ELB-400626),31
-AL-00147,CO-000144,document_mismatch,CO-000144,Application and certificate disagree on registration number (FAKE-DUN-440230 vs FAKE-DUN-404230),40
-AL-00148,CO-000158,document_mismatch,CO-000158,"Application and certificate disagree on address (482 Main Street, Stonebridge vs 18 Main Street, Stonebridge)",2
-AL-00149,CO-000182,document_mismatch,CO-000182,Application and certificate disagree on registration number (FAKE-DUN-170061 vs FAKE-DUN-710061),26
-AL-00150,CO-000191,document_mismatch,CO-000191,"Application and certificate disagree on address (577 Mill Street, Eastport vs 15 Mill Street, Eastport)",35
-AL-00151,CO-000210,document_mismatch,CO-000210,Application and certificate disagree on registration number (FAKE-ORS-415650 vs FAKE-ORS-415560),2
-AL-00152,CO-000215,document_mismatch,CO-000215,Application and certificate disagree on registration number (FAKE-ELB-832401 vs FAKE-ELB-382401),7
-AL-00153,CO-000236,document_mismatch,CO-000236,Application and certificate disagree on registration number (FAKE-ELB-274965 vs FAKE-ELB-724965),28
-AL-00154,CO-000239,document_mismatch,CO-000239,"Application and certificate disagree on address (857 Church Street, Stonebridge vs 109 Church Street, Stonebridge)",31
-AL-00155,CO-000277,document_mismatch,CO-000277,"Application and certificate disagree on address (911 Church Street, Stonebridge vs 390 Church Street, Stonebridge)",17
-AL-00156,CO-000298,document_mismatch,CO-000298,Application and certificate disagree on registration number (FAKE-VEL-293506 vs FAKE-VEL-923506),38
-AL-00157,CO-000325,document_mismatch,CO-000325,"Application and certificate disagree on address (445 Main Street, Stonebridge vs 445 Main Street, Lakeview)",13
-AL-00158,CO-000334,document_mismatch,CO-000334,Application and certificate disagree on registration number (FAKE-ORS-983040 vs FAKE-ORS-980340),22
-AL-00159,CO-000335,document_mismatch,CO-000335,Application and certificate disagree on registration number (FAKE-ELB-046029 vs FAKE-ELB-046209),23
-AL-00160,CO-000341,document_mismatch,CO-000341,Application and certificate disagree on registration number (FAKE-NOR-291448 vs FAKE-NOR-219448),29
-AL-00161,CO-000376,document_mismatch,CO-000376,"Application and certificate disagree on address (456 Mill Street, Lakeview vs 456 Mill Street, Stonebridge)",12
-AL-00162,CO-000397,document_mismatch,CO-000397,"Application and certificate disagree on address (279 Station Street, Highmoor vs 69 Station Street, Highmoor)",33
-AL-00163,CO-000010,high_risk_location,CO-000010,"CO-000010 is registered in Tessolia (high-risk), the client itself",10
-AL-00164,CO-000030,high_risk_location,CO-000030,"CO-000030 is registered in Tessolia (high-risk), the client itself",30
-AL-00165,CO-000034,high_risk_location,CO-000034,"CO-000034 is registered in Belmara (high-risk), the client itself",34
-AL-00166,CO-000083,high_risk_location,CO-000083,"CO-000083 is registered in Zavria (high-risk), the client itself",31
-AL-00167,CO-000094,high_risk_location,CO-000094,"CO-000094 is registered in Tessolia (high-risk), the client itself",42
-AL-00168,CO-000105,high_risk_location,CO-000105,"CO-000105 is registered in Tessolia (high-risk), the client itself",1
-AL-00169,CO-000110,high_risk_location,CO-000110,"CO-000110 is registered in Korund (high-risk), the client itself",6
-AL-00170,CO-000131,high_risk_location,CO-000131,"CO-000131 is registered in Belmara (high-risk), the client itself",27
-AL-00171,CO-000147,high_risk_location,CO-000147,"CO-000147 is registered in Tessolia (high-risk), the client itself",43
-AL-00172,CO-000162,high_risk_location,CO-000162,"CO-000162 is registered in Belmara (high-risk), the client itself",6
-AL-00173,CO-000172,high_risk_location,CO-000172,"CO-000172 is registered in Tessolia (high-risk), the client itself",16
-AL-00174,CO-000180,high_risk_location,CO-000180,"CO-000180 is registered in Tessolia (high-risk), the client itself",24
-AL-00175,CO-000190,high_risk_location,CO-000190,"CO-000492 is registered in Tessolia (high-risk), 3 link(s) above the client",34
-AL-00176,CO-000192,high_risk_location,CO-000192,"CO-000572 is registered in Zavria (high-risk), 2 link(s) above the client",36
-AL-00177,CO-000258,high_risk_location,CO-000258,"CO-000486 is registered in Korund (high-risk), 2 link(s) above the client",50
-AL-00178,CO-000265,high_risk_location,CO-000265,"CO-000265 is registered in Zavria (high-risk), the client itself",5
-AL-00179,CO-000285,high_risk_location,CO-000285,"CO-000285 is registered in Belmara (high-risk), the client itself",25
-AL-00180,CO-000291,high_risk_location,CO-000291,"CO-000403 is registered in Korund (high-risk), 3 link(s) above the client",31
-AL-00181,CO-000299,high_risk_location,CO-000299,"CO-000525 is registered in Belmara (high-risk), 1 link(s) above the client",39
-AL-00182,CO-000306,high_risk_location,CO-000306,"CO-000306 is registered in Tessolia (high-risk), the client itself",46
-AL-00183,CO-000313,high_risk_location,CO-000313,"CO-000313 is registered in Zavria (high-risk), the client itself",1
-AL-00184,CO-000328,high_risk_location,CO-000328,"CO-000328 is registered in Korund (high-risk), the client itself",16
-AL-00185,CO-000333,high_risk_location,CO-000333,"CO-000333 is registered in Tessolia (high-risk), the client itself",21
-AL-00186,CO-000344,high_risk_location,CO-000344,"CO-000344 is registered in Tessolia (high-risk), the client itself",32
-AL-00187,CO-000350,high_risk_location,CO-000350,"CO-000350 is registered in Belmara (high-risk), the client itself",38
-AL-00188,CO-000360,high_risk_location,CO-000360,"CO-000360 is registered in Zavria (high-risk), the client itself",48
-AL-00189,CO-000366,high_risk_location,CO-000366,"CO-000366 is registered in Belmara (high-risk), the client itself",2
-AL-00190,CO-000400,high_risk_location,CO-000400,"CO-000587 is registered in Tessolia (high-risk), 3 link(s) above the client",36
-AL-00191,CO-000036,untraceable_structure,CO-000036,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",36
-AL-00192,CO-000041,untraceable_structure,CO-000041,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",41
-AL-00193,CO-000042,untraceable_structure,CO-000042,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",42
-AL-00194,CO-000080,untraceable_structure,CO-000080,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",28
-AL-00195,CO-000084,untraceable_structure,CO-000084,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",32
-AL-00196,CO-000091,untraceable_structure,CO-000091,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",39
-AL-00197,CO-000101,untraceable_structure,CO-000101,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",49
-AL-00198,CO-000103,untraceable_structure,CO-000103,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",51
-AL-00199,CO-000135,untraceable_structure,CO-000135,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",31
-AL-00200,CO-000139,untraceable_structure,CO-000139,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",35
-AL-00201,CO-000190,untraceable_structure,CO-000190,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",34
-AL-00202,CO-000192,untraceable_structure,CO-000192,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",36
-AL-00203,CO-000196,untraceable_structure,CO-000196,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",40
-AL-00204,CO-000204,untraceable_structure,CO-000204,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",48
-AL-00205,CO-000242,untraceable_structure,CO-000242,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",34
-AL-00206,CO-000245,untraceable_structure,CO-000245,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",37
-AL-00207,CO-000255,untraceable_structure,CO-000255,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",47
-AL-00208,CO-000256,untraceable_structure,CO-000256,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",48
-AL-00209,CO-000258,untraceable_structure,CO-000258,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",50
-AL-00210,CO-000291,untraceable_structure,CO-000291,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",31
-AL-00211,CO-000292,untraceable_structure,CO-000292,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",32
-AL-00212,CO-000299,untraceable_structure,CO-000299,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",39
-AL-00213,CO-000303,untraceable_structure,CO-000303,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",43
-AL-00214,CO-000307,untraceable_structure,CO-000307,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",47
-AL-00215,CO-000310,untraceable_structure,CO-000310,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",50
-AL-00216,CO-000346,untraceable_structure,CO-000346,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",34
-AL-00217,CO-000351,untraceable_structure,CO-000351,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",39
-AL-00218,CO-000400,untraceable_structure,CO-000400,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",36
+AL-00101,CO-000366,sanctions_match,PE-001156,Elena Torres Pérez resembles sanctions entry SL-0122 'Elena Pérez Romero' (name score 78; date of birth missing on one side),2
+AL-00102,CO-000370,sanctions_match,PE-001167,Liu Yan resembles sanctions entry SL-0258 'Liu Yanlei' (name score 82; date of birth missing on one side),6
+AL-00103,CO-000372,sanctions_match,PE-001175,Lena zu Fischer resembles sanctions entry SL-0210 'Jonas Fischer' (name score 80; date of birth missing on one side),8
+AL-00104,CO-000380,sanctions_match,PE-001194,Wnag Yanting resembles sanctions entry SL-0095 'Wang Yanting' (name score 92; date of birth matches exactly),16
+AL-00105,CO-000381,sanctions_match,PE-001195,Omar Hassan resembles sanctions entry SL-0030 'Hassan Karim' (name score 78; date of birth is consistent (same year or one digit slip)),17
+AL-00106,CO-000390,sanctions_match,PE-001226,N. Mansuur resembles sanctions entry SL-0137 'Noor Mansour' (name score 76; date of birth matches exactly),26
+AL-00107,CO-000391,sanctions_match,PE-001228,I. Bekker resembles sanctions entry SL-0149 'Ingrid Becker' (name score 67; date of birth matches exactly),27
+AL-00108,CO-000018,hidden_owner,PE-001391,PE-001391 owns 31.1% of CO-000018 through 3 ownership links (PE-001391 -> CO-000503 -> CO-000504 -> CO-000018) but is not declared as an owner,18
+AL-00109,CO-000022,hidden_owner,PE-001397,PE-001397 owns 35.8% of CO-000022 through 4 ownership links (PE-001397 -> CO-000507 -> CO-000508 -> CO-000509 -> CO-000022) but is not declared as an owner,22
+AL-00110,CO-000054,hidden_owner,PE-001422,PE-001422 owns 31.6% of CO-000054 through 4 ownership links (PE-001422 -> CO-000526 -> CO-000527 -> CO-000528 -> CO-000054) but is not declared as an owner,2
+AL-00111,CO-000055,hidden_owner,PE-001401,PE-001401 owns 51.0% of CO-000055 through 2 ownership links (PE-001401 -> CO-000510 -> CO-000055) but is not declared as an owner,3
+AL-00112,CO-000065,hidden_owner,PE-001388,PE-001388 owns 54.5% of CO-000065 through 3 ownership links (PE-001388 -> CO-000501 -> CO-000502 -> CO-000065) but is not declared as an owner,13
+AL-00113,CO-000109,hidden_owner,PE-001372,PE-001372 owns 56.6% of CO-000109 through 3 ownership links (PE-001372 -> CO-000489 -> CO-000490 -> CO-000109) but is not declared as an owner,5
+AL-00114,CO-000118,hidden_owner,PE-001340,PE-001340 owns 47.3% of CO-000118 through 3 ownership links (PE-001340 -> CO-000464 -> CO-000465 -> CO-000118) but is not declared as an owner,14
+AL-00115,CO-000127,hidden_owner,PE-001370,PE-001370 owns 54.1% of CO-000127 through 2 ownership links (PE-001370 -> CO-000488 -> CO-000127) but is not declared as an owner,23
+AL-00116,CO-000160,hidden_owner,PE-001337,PE-001337 owns 35.0% of CO-000160 through 3 ownership links (PE-001337 -> CO-000462 -> CO-000463 -> CO-000160) but is not declared as an owner,4
+AL-00117,CO-000164,hidden_owner,PE-001264,PE-001264 owns 46.4% of CO-000164 through 2 ownership links (PE-001264 -> CO-000406 -> CO-000164) but is not declared as an owner,8
+AL-00118,CO-000173,hidden_owner,PE-001403,PE-001403 owns 41.3% of CO-000173 through 3 ownership links (PE-001403 -> CO-000511 -> CO-000512 -> CO-000173) but is not declared as an owner,17
+AL-00119,CO-000218,hidden_owner,PE-001309,PE-001309 owns 33.6% of CO-000218 through 3 ownership links (PE-001309 -> CO-000441 -> CO-000442 -> CO-000218) but is not declared as an owner,10
+AL-00120,CO-000221,hidden_owner,PE-001281,PE-001281 owns 37.6% of CO-000221 through 4 ownership links (PE-001281 -> CO-000419 -> CO-000420 -> CO-000421 -> CO-000221) but is not declared as an owner,13
+AL-00121,CO-000226,hidden_owner,PE-001412,PE-001412 owns 52.5% of CO-000226 through 4 ownership links (PE-001412 -> CO-000518 -> CO-000519 -> CO-000520 -> CO-000226) but is not declared as an owner,18
+AL-00122,CO-000229,hidden_owner,PE-001329,PE-001329 owns 43.9% of CO-000229 through 4 ownership links (PE-001329 -> CO-000456 -> CO-000457 -> CO-000458 -> CO-000229) but is not declared as an owner,21
+AL-00123,CO-000274,hidden_owner,PE-001333,PE-001333 owns 30.3% of CO-000274 through 4 ownership links (PE-001333 -> CO-000459 -> CO-000460 -> CO-000461 -> CO-000274) but is not declared as an owner,14
+AL-00124,CO-000323,hidden_owner,PE-001305,PE-001305 owns 54.4% of CO-000323 through 4 ownership links (PE-001305 -> CO-000438 -> CO-000439 -> CO-000440 -> CO-000323) but is not declared as an owner,11
+AL-00125,CO-000330,hidden_owner,PE-001285,PE-001285 owns 53.6% of CO-000330 through 2 ownership links (PE-001285 -> CO-000422 -> CO-000330) but is not declared as an owner,18
+AL-00126,CO-000338,hidden_owner,PE-001394,PE-001394 owns 58.2% of CO-000338 through 3 ownership links (PE-001394 -> CO-000505 -> CO-000506 -> CO-000338) but is not declared as an owner,26
+AL-00127,CO-000370,hidden_owner,PE-001277,PE-001277 owns 33.4% of CO-000370 through 4 ownership links (PE-001277 -> CO-000416 -> CO-000417 -> CO-000418 -> CO-000370) but is not declared as an owner,6
+AL-00128,CO-000377,hidden_owner,PE-001322,PE-001322 owns 53.8% of CO-000377 through 2 ownership links (PE-001322 -> CO-000451 -> CO-000377) but is not declared as an owner,13
+AL-00129,CO-000378,hidden_owner,PE-001380,PE-001380 owns 44.0% of CO-000378 through 3 ownership links (PE-001380 -> CO-000495 -> CO-000496 -> CO-000378) but is not declared as an owner,14
+AL-00130,CO-000001,document_mismatch,CO-000001,"Application and certificate disagree on address (292 Hill Street, Northgate vs 309 Hill Street, Northgate)",1
+AL-00131,CO-000032,document_mismatch,CO-000032,Application and certificate disagree on registration number (FAKE-CAS-195522 vs FAKE-CAS-915522),32
+AL-00132,CO-000035,document_mismatch,CO-000035,Application and certificate disagree on registration number (FAKE-NOR-866387 vs FAKE-NOR-686387),35
+AL-00133,CO-000044,document_mismatch,CO-000044,Application and certificate disagree on registration number (FAKE-VEL-789870 vs FAKE-VEL-879870),44
+AL-00134,CO-000049,document_mismatch,CO-000049,"Application and certificate disagree on address (11 Bridge Street, Stonebridge vs 11 Bridge Street, Eastport)",49
+AL-00135,CO-000051,document_mismatch,CO-000051,Application and certificate disagree on registration number (FAKE-DUN-933434 vs FAKE-DUN-934334),51
+AL-00136,CO-000064,document_mismatch,CO-000064,"Application and certificate disagree on address (232 Garden Street, Highmoor vs 85 Garden Street, Highmoor)",12
+AL-00137,CO-000073,document_mismatch,CO-000073,"Application and certificate disagree on address (716 Church Street, Highmoor vs 716 Church Street, Lakeview)",21
+AL-00138,CO-000086,document_mismatch,CO-000086,"Application and certificate disagree on address (322 Bridge Street, Northgate vs 698 Bridge Street, Northgate)",34
+AL-00139,CO-000088,document_mismatch,CO-000088,Application and certificate disagree on registration number (FAKE-VEL-006447 vs FAKE-VEL-006474),36
+AL-00140,CO-000092,document_mismatch,CO-000092,"Application and certificate disagree on address (403 Garden Street, Eastport vs 499 Garden Street, Eastport)",40
+AL-00141,CO-000111,document_mismatch,CO-000111,Application and certificate disagree on registration number (FAKE-VEL-215343 vs FAKE-VEL-215334),7
+AL-00142,CO-000116,document_mismatch,CO-000116,Application and certificate disagree on registration number (FAKE-DUN-620165 vs FAKE-DUN-621065),12
+AL-00143,CO-000125,document_mismatch,CO-000125,"Application and certificate disagree on address (876 Church Street, Eastport vs 876 Church Street, Lakeview)",21
+AL-00144,CO-000126,document_mismatch,CO-000126,"Application and certificate disagree on address (334 Bridge Street, Northgate vs 334 Bridge Street, Stonebridge)",22
+AL-00145,CO-000135,document_mismatch,CO-000135,Application and certificate disagree on registration number (FAKE-ELB-400662 vs FAKE-ELB-400626),31
+AL-00146,CO-000144,document_mismatch,CO-000144,Application and certificate disagree on registration number (FAKE-DUN-440230 vs FAKE-DUN-404230),40
+AL-00147,CO-000158,document_mismatch,CO-000158,"Application and certificate disagree on address (482 Main Street, Stonebridge vs 18 Main Street, Stonebridge)",2
+AL-00148,CO-000182,document_mismatch,CO-000182,Application and certificate disagree on registration number (FAKE-DUN-170061 vs FAKE-DUN-710061),26
+AL-00149,CO-000191,document_mismatch,CO-000191,"Application and certificate disagree on address (577 Mill Street, Eastport vs 15 Mill Street, Eastport)",35
+AL-00150,CO-000210,document_mismatch,CO-000210,Application and certificate disagree on registration number (FAKE-ORS-415650 vs FAKE-ORS-415560),2
+AL-00151,CO-000215,document_mismatch,CO-000215,Application and certificate disagree on registration number (FAKE-ELB-832401 vs FAKE-ELB-382401),7
+AL-00152,CO-000236,document_mismatch,CO-000236,Application and certificate disagree on registration number (FAKE-ELB-274965 vs FAKE-ELB-724965),28
+AL-00153,CO-000239,document_mismatch,CO-000239,"Application and certificate disagree on address (857 Church Street, Stonebridge vs 109 Church Street, Stonebridge)",31
+AL-00154,CO-000277,document_mismatch,CO-000277,"Application and certificate disagree on address (911 Church Street, Stonebridge vs 390 Church Street, Stonebridge)",17
+AL-00155,CO-000298,document_mismatch,CO-000298,Application and certificate disagree on registration number (FAKE-VEL-293506 vs FAKE-VEL-923506),38
+AL-00156,CO-000325,document_mismatch,CO-000325,"Application and certificate disagree on address (445 Main Street, Stonebridge vs 445 Main Street, Lakeview)",13
+AL-00157,CO-000334,document_mismatch,CO-000334,Application and certificate disagree on registration number (FAKE-ORS-983040 vs FAKE-ORS-980340),22
+AL-00158,CO-000335,document_mismatch,CO-000335,Application and certificate disagree on registration number (FAKE-ELB-046029 vs FAKE-ELB-046209),23
+AL-00159,CO-000341,document_mismatch,CO-000341,Application and certificate disagree on registration number (FAKE-NOR-291448 vs FAKE-NOR-219448),29
+AL-00160,CO-000376,document_mismatch,CO-000376,"Application and certificate disagree on address (456 Mill Street, Lakeview vs 456 Mill Street, Stonebridge)",12
+AL-00161,CO-000397,document_mismatch,CO-000397,"Application and certificate disagree on address (279 Station Street, Highmoor vs 69 Station Street, Highmoor)",33
+AL-00162,CO-000010,high_risk_location,CO-000010,"CO-000010 is registered in Tessolia (high-risk), the client itself",10
+AL-00163,CO-000030,high_risk_location,CO-000030,"CO-000030 is registered in Tessolia (high-risk), the client itself",30
+AL-00164,CO-000034,high_risk_location,CO-000034,"CO-000034 is registered in Belmara (high-risk), the client itself",34
+AL-00165,CO-000083,high_risk_location,CO-000083,"CO-000083 is registered in Zavria (high-risk), the client itself",31
+AL-00166,CO-000094,high_risk_location,CO-000094,"CO-000094 is registered in Tessolia (high-risk), the client itself",42
+AL-00167,CO-000105,high_risk_location,CO-000105,"CO-000105 is registered in Tessolia (high-risk), the client itself",1
+AL-00168,CO-000110,high_risk_location,CO-000110,"CO-000110 is registered in Korund (high-risk), the client itself",6
+AL-00169,CO-000131,high_risk_location,CO-000131,"CO-000131 is registered in Belmara (high-risk), the client itself",27
+AL-00170,CO-000147,high_risk_location,CO-000147,"CO-000147 is registered in Tessolia (high-risk), the client itself",43
+AL-00171,CO-000162,high_risk_location,CO-000162,"CO-000162 is registered in Belmara (high-risk), the client itself",6
+AL-00172,CO-000172,high_risk_location,CO-000172,"CO-000172 is registered in Tessolia (high-risk), the client itself",16
+AL-00173,CO-000180,high_risk_location,CO-000180,"CO-000180 is registered in Tessolia (high-risk), the client itself",24
+AL-00174,CO-000190,high_risk_location,CO-000190,"CO-000492 is registered in Tessolia (high-risk), 3 link(s) above the client",34
+AL-00175,CO-000192,high_risk_location,CO-000192,"CO-000572 is registered in Zavria (high-risk), 2 link(s) above the client",36
+AL-00176,CO-000258,high_risk_location,CO-000258,"CO-000486 is registered in Korund (high-risk), 2 link(s) above the client",50
+AL-00177,CO-000265,high_risk_location,CO-000265,"CO-000265 is registered in Zavria (high-risk), the client itself",5
+AL-00178,CO-000285,high_risk_location,CO-000285,"CO-000285 is registered in Belmara (high-risk), the client itself",25
+AL-00179,CO-000291,high_risk_location,CO-000291,"CO-000403 is registered in Korund (high-risk), 3 link(s) above the client",31
+AL-00180,CO-000299,high_risk_location,CO-000299,"CO-000525 is registered in Belmara (high-risk), 1 link(s) above the client",39
+AL-00181,CO-000306,high_risk_location,CO-000306,"CO-000306 is registered in Tessolia (high-risk), the client itself",46
+AL-00182,CO-000313,high_risk_location,CO-000313,"CO-000313 is registered in Zavria (high-risk), the client itself",1
+AL-00183,CO-000328,high_risk_location,CO-000328,"CO-000328 is registered in Korund (high-risk), the client itself",16
+AL-00184,CO-000333,high_risk_location,CO-000333,"CO-000333 is registered in Tessolia (high-risk), the client itself",21
+AL-00185,CO-000344,high_risk_location,CO-000344,"CO-000344 is registered in Tessolia (high-risk), the client itself",32
+AL-00186,CO-000350,high_risk_location,CO-000350,"CO-000350 is registered in Belmara (high-risk), the client itself",38
+AL-00187,CO-000360,high_risk_location,CO-000360,"CO-000360 is registered in Zavria (high-risk), the client itself",48
+AL-00188,CO-000366,high_risk_location,CO-000366,"CO-000366 is registered in Belmara (high-risk), the client itself",2
+AL-00189,CO-000400,high_risk_location,CO-000400,"CO-000587 is registered in Tessolia (high-risk), 3 link(s) above the client",36
+AL-00190,CO-000036,untraceable_structure,CO-000036,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",36
+AL-00191,CO-000041,untraceable_structure,CO-000041,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",41
+AL-00192,CO-000042,untraceable_structure,CO-000042,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",42
+AL-00193,CO-000080,untraceable_structure,CO-000080,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",28
+AL-00194,CO-000084,untraceable_structure,CO-000084,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",32
+AL-00195,CO-000091,untraceable_structure,CO-000091,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",39
+AL-00196,CO-000101,untraceable_structure,CO-000101,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",49
+AL-00197,CO-000103,untraceable_structure,CO-000103,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",51
+AL-00198,CO-000135,untraceable_structure,CO-000135,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",31
+AL-00199,CO-000139,untraceable_structure,CO-000139,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",35
+AL-00200,CO-000190,untraceable_structure,CO-000190,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",34
+AL-00201,CO-000192,untraceable_structure,CO-000192,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",36
+AL-00202,CO-000196,untraceable_structure,CO-000196,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",40
+AL-00203,CO-000204,untraceable_structure,CO-000204,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",48
+AL-00204,CO-000242,untraceable_structure,CO-000242,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",34
+AL-00205,CO-000245,untraceable_structure,CO-000245,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",37
+AL-00206,CO-000255,untraceable_structure,CO-000255,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",47
+AL-00207,CO-000256,untraceable_structure,CO-000256,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",48
+AL-00208,CO-000258,untraceable_structure,CO-000258,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",50
+AL-00209,CO-000291,untraceable_structure,CO-000291,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",31
+AL-00210,CO-000292,untraceable_structure,CO-000292,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",32
+AL-00211,CO-000299,untraceable_structure,CO-000299,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",39
+AL-00212,CO-000303,untraceable_structure,CO-000303,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",43
+AL-00213,CO-000307,untraceable_structure,CO-000307,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",47
+AL-00214,CO-000310,untraceable_structure,CO-000310,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",50
+AL-00215,CO-000346,untraceable_structure,CO-000346,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",34
+AL-00216,CO-000351,untraceable_structure,CO-000351,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",39
+AL-00217,CO-000400,untraceable_structure,CO-000400,"Ownership chain continues beyond the 4-link tracing cap, so owners above that level were not checked",36

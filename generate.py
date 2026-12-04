@@ -10,6 +10,7 @@ from generator.chains import plant_chains
 from generator.location_mismatch import plant_document_mismatches, plant_high_risk_locations
 import pandas as pd
 from generator.dob_noise import apply_dob_noise
+from generator.harmless import add_harmless_holdings
 
 
 def main():
@@ -28,6 +29,7 @@ def main():
     plant_chains(injector, tables, cfg, random.Random(f"{seed}-chains"))
     plant_high_risk_locations(injector, tables, cfg, random.Random(f"{seed}-location"))
     plant_document_mismatches(injector, tables, cfg, random.Random(f"{seed}-mismatch"))
+    add_harmless_holdings(injector, tables, cfg, random.Random(f"{seed}-harmless"))
     persons, answer_key = injector.results()
     persons, sanctions, answer_key = apply_dob_noise(
     persons, sanctions, answer_key, cfg, random.Random(f"{seed}-dob"))

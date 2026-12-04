@@ -1,6 +1,6 @@
 flag,outcome,reason,count
 hidden_owner,missed,chain deeper than the tracing cap,18
-sanctions_match,false_alarm,clean person: close name and a consistent date of birth,26
+sanctions_match,false_alarm,clean person: close name and a consistent date of birth,25
 sanctions_match,false_alarm,clean person: close name and a missing date of birth,31
 sanctions_match,false_alarm,look-alike (trap) flagged,5
 sanctions_match,missed,name changed too much (score below the name threshold),2
