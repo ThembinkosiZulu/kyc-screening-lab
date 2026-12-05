@@ -1,4 +1,5 @@
 import pandas as pd
+import math
 
 from generator.chains import HOLDING_WORDS
 from generator.clean import SUFFIX, WORD_A, _pct_split, _random_dob, _unique_reg_number
@@ -74,9 +75,10 @@ def add_harmless_holdings(inj, tables, cfg, rng):
         n_levels = rng.choices(level_values, weights=level_weights, k=1)[0]
         stake = round(rng.uniform(low_stake, high_stake), 1)
 
-        # split the top holding between 2 or 3 people so nobody gets near the threshold
+        # split the top holding between enough people that nobody gets near the threshold
         for _ in range(500):
-            split = _pct_split(rng.choice([2, 3]), rng)
+            n_owners = max(2, math.ceil(stake / 10)) + rng.choice([0, 1])
+            split = _pct_split(n_owners, rng)
             if max(split) * stake / 100 < threshold - 5:
                 break
         else:

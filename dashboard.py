@@ -239,6 +239,23 @@ with tab_ml:
             with st.expander("Learn before the evasion period, test after it"):
                 st.dataframe(t.assign(flag=t["flag"].map(nice)).round(3), hide_index=True)
 
+fair = optional_csv("fair_comparison_curves.csv")
+if fair is not None:
+    with tab_ml:
+        st.subheader("Sanctions at the same strictness")
+        st.caption("Each point is one setting of the rules (name threshold) or of the ML "
+                   "model (probability cut-off). Further up and to the right is better.")
+        curve = alt.Chart(fair.dropna(subset=["precision"])).mark_line(point=True).encode(
+            x=alt.X("recall:Q", title="Real matches caught (recall)",
+                    scale=alt.Scale(domain=[0.5, 1])),
+            y=alt.Y("precision:Q", title="Alerts that were real (precision)",
+                    scale=alt.Scale(domain=[0, 1])),
+            color=alt.Color("method:N", title="Method"),
+            order="setting:Q",
+            tooltip=["method", "setting", "alerts", "recall", "precision"])
+        st.altair_chart(curve, use_container_width=True)
+
+
 with tab_queue:
     st.subheader("Alert queue")
     flags = sorted(alerts["flag_type"].unique())
