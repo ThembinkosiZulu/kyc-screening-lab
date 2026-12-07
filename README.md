@@ -1,8 +1,13 @@
 # KYC Screening Lab
 
-Synthetic KYC onboarding data with planted red flags, a screening pipeline that has to find them and a comparison of rules against a machine-learning model. All people, companies, countries and sanctions entries are fictional.
+Synthetic KYC onboarding data with planted red flags, a screening pipeline that has to find them, a scoring step that compares what it finds with the answer key, a machine-learning comparison and a dashboard. All people, companies, countries and sanctions entries are fictional.
 
-This README covers **Part 1: the synthetic onboarding generator**. The screening pipeline and dashboard are documented as they are built.
+Five parts:
+- **Generator:** builds the fictional world and plants the red flags.
+- **Screener:** finds the red flags using only the detector inputs.
+- **Evaluation:** scores the screener against the answer key.
+- **ML comparison:** a random-forest model compared with the rules.
+- **Dashboard:** a Streamlit app that shows the results.
 
 ## Setup
 
@@ -26,14 +31,23 @@ pip install -r requirements.txt
 
 ## Run
 
+Run these in order. Each step needs the one before it.
+
 ```
-python generate.py            # builds data/ and answer_key/
-python validate_dataset.py    # audits the generated data against the answer key
-python -m pytest              # runs the unit tests
-python peek_key.py hidden_owner   # shows 3 examples of one flag type
+python generate.py                 # builds data/ and answer_key/
+python validate_dataset.py         # audits the data against the answer key
+python run_name_screening.py       # name threshold sweep
+python run_ownership_tracing.py    # tracing depth sweep
+python run_validation_report.py    # alert queue, injected vs detected, error taxonomy, evasion check
+python run_ml_comparison.py        # machine learning against the rules
+python run_fair_comparison.py      # same-strictness comparison on sanctions
+streamlit run dashboard.py         # dashboard in the browser (Ctrl+C to stop)
+python -m pytest                   # 58 unit tests 
 ```
 
-The same seed in `config/config.yaml` always produces the same data.
+Extra tools: `peek_key.py` (examples of one flag type), `dob_breakdown.py`, `run_rules_tuning.py` and `run_rules_tuning_cv.py` (tuning experiments).
+
+The same seed in `config/config.yaml` always gives the same data. After changing the data or settings, rerun the steps and press R in the dashboard.
 
 ## Configuration (`config/config.yaml`)
 
@@ -52,6 +66,18 @@ All counts, rates and switches live in this file. The main settings:
 | `collision_max_similarity` | Clean people must score below this against every sanctions name. |
 | `high_risk_mode_mix`, `mismatch_field_mix` | Where high-risk locations and document mismatches are planted. |
 | `allow_multi_flag`, `multi_flag_probability` | Whether a company can carry more than one flag and how often. |
+| `dob_noise` | How dates of birth are damaged: for people (complete, blank, year only, digit slip) and for the sanctions list (complete, year only). Planted matches get the damage in exact proportions. |
+| `lookalike_dob_mix` | A look-alike's date of birth: far, same year or one digit slip from the sanctioned date. |
+| `harmless_holdings` | Ordinary holding structures on clean clients: share, number of stacked levels and share of the client held (20 to 90%). Nobody behind them exceeds 20%. |
+
+## Screener settings (`screener/settings.py`)
+
+| Setting | Meaning |
+|---|---|
+| `NAME_THRESHOLD` | Name score needed when the date of birth matches exactly (60). |
+| `DOB_STEP` | Extra name score needed for each weaker level of date-of-birth evidence (10). |
+| `OWNERSHIP_THRESHOLD` | Beneficial ownership threshold, in percent (25). |
+| `DEPTH_CAP` | Number of ownership links the tracer follows above a client (4). |
 
 ## What the detector gets (`data/`)
 
@@ -98,43 +124,68 @@ Depth means the number of ownership links from the person to the client. A direc
 
 ## How the generator works
 
-1. Load and validate the config. Each part of the generator gets its own random stream from the seed.
+1. Load and validate the config. Each part gets its own random stream from the seed.
 2. Build clean companies: people, directors, declared direct owners (100%) and two matching documents.
-3. Build the sanctions list and re-roll any clean person whose name scores 90 or more against it.
+3. Build the sanctions list. Re-roll any clean person whose cleaned name scores 90 or more against it (the same cleaning method the screener uses).
 4. Plant sanctions matches and look-alikes (exact counts, random owner or director).
 5. Plant hidden owners and near-misses by building chains backwards from a target stake.
 6. Plant high-risk locations.
 7. Plant document mismatches last, so earlier steps cannot overwrite them.
-8. Write the data and the answer key.
+8. Add harmless holding structures to some clean clients.
+9. Damage dates of birth (blank, year only, digit slip), with exact proportions on the planted matches.
+10. Write the data and the answer key.
 
-## Validation
+## The screener and the evaluation
 
-`python validate_dataset.py` recomputes hidden owners, high-risk locations and document mismatches from the saved files and compares them with the answer key. Results for the shipped config (seed 42):
+The screener reads only `data/`. It never reads the answer key. A test checks this.
 
-- All six planted rates match the configured rates (+0.00 pp).
-- Hidden owners: 40 found in the data, 40 in the key. High-risk locations: 28 and 28. Document mismatches: 32 and 32.
-- Chain depth is 2 to 4 before period 27 and 5 to 6 from period 27 (the evasion event).
-- 8 of 176 flagged companies carry more than one answer key row.
+- **Sanctions:** names are cleaned and compared with each sanctions entry. The date of birth is graded as exact, consistent, missing or contradicting. The weaker the date evidence, the higher the name score needed.
+- **Hidden owners:** ownership links become a NetworkX graph. From each client the tracer multiplies percentages along each path, adds the paths for each person and alerts on a person at 25% or more who is not a declared owner.
+- **Document mismatch:** the application and the certificate are compared on registration number and address.
+- **High-risk location:** any company in the chain, up to the depth cap, registered in a listed country.
+- **Untraceable structure:** a client whose chain runs beyond the depth cap is flagged for review. This is the evasion signal.
+
+Every alert has a plain-language reason. The `evaluation/` code is the only code that reads the answer key. Results are saved in `outputs/` (alert queue, validation tables, error taxonomy, evasion check, threshold sweep, ML comparison).
+
+## Dashboard
+
+`streamlit run dashboard.py` opens a local page with six tabs: overview with headline numbers, name-threshold trade-off, evasion event, ownership chain view, rules against ML and the alert queue. It reads the files in `outputs/`.
+
+## Validation (seed 42, shipped config)
+
+| Flag | Planted | Alerts | Correct | Recall | Precision |
+|---|---|---|---|---|---|
+| Sanctions match | 48 | 78 | 46 | 0.958 | 0.590 |
+| Hidden owner | 40 | 22 | 22 | 0.550 | 1.000 |
+| Document mismatch | 32 | 32 | 32 | 1.000 | 1.000 |
+| High-risk location | 28 | 28 | 28 | 1.000 | 1.000 |
+
+- Look-alikes wrongly flagged: 2 of 48. Near-miss chains wrongly flagged: 0 of 20.
+- Hidden owners: 22 of 22 up to depth 4, 0 of 18 from the evasion period (period 27). The untraceable-structure signal flagged all 28 deep chains in the same period.
+- Document mismatch and high-risk location are within 2 points of the planted rate. Sanctions and hidden owner are not.
 
 ## limitations
 
-- **Small name lists.** Each culture uses a short hand-written name list. 274 of about 1,250 clean people had to be re-rolled to avoid close matches with the sanctions list. As a result, clean people never resemble a sanctions name closely, so name frequency must not be used as a model feature.
-- **Chains only exist where planted.** Clean companies have only direct declared owners, so having a holding company currently signals a hidden-owner or near-miss case. A model can exploit this. Planned fix: add harmless declared holding structures to clean companies.
-- **Overlap by design.** High-risk holding-company cases can only be planted on companies that already have a chain, so they overlap with hidden-owner and near-miss cases.
-- **Ownership only.** Control through voting rights or board appointments is not modelled.
-- **Clean chains.** Chains have no missing links or missing percentages, so tracing is easier than in real data.
-- **One evasion pattern.** Only the deeper-chain evasion is implemented. Heavier spelling changes and split stakes are not yet switches.
+- **Small name lists.** 326 clean people were re-rolled to avoid close matches with the sanctions list, so clean people never closely resemble a sanctions name.
+- **Small samples.** 28 to 48 cases per flag, one random seed. One case moves recall by 2 to 4 points.
+- **Settings chosen on the same data.** The rules' name threshold and date-of-birth step were chosen by looking at these same companies.
+- **Harmless holdings stay within the depth cap,** so a chain deeper than the cap still points to a planted case.
+- **Clean chains.** No missing links or percentages. Control through voting rights or board seats is not modelled.
+- **One evasion pattern** (deeper chains). Heavier spelling changes and split stakes are not implemented.
 
 ## Project structure
 
 ```
-config/config.yaml        settings
-generator/                generator code (names, clean data, sanctions, variants,
-                          look-alikes, collisions, injection, chains, location and mismatch)
+config/config.yaml        generator settings
+generator/                generator code
+screener/                 detector code (reads data/ only) and settings.py
+evaluation/               scoring code (the only code that reads the answer key)
+shared/                   name cleaning used by both the generator and the screener
 tests/                    unit tests
-generate.py               builds the data
-validate_dataset.py       audits the data against the answer key
-peek_key.py               prints examples of one flag type
+generate.py, validate_dataset.py, run_*.py, peek_key.py, dob_breakdown.py
+dashboard.py, dashboard_helpers.py
 data/                     detector inputs (generated)
 answer_key/               scoring key (generated, never read by the detector)
+outputs/                  alert queue and result tables (generated)
+```
 ```
