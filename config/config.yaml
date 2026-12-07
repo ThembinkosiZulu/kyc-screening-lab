@@ -68,5 +68,5 @@ lookalike_dob_mix:        # how a look-alike's date of birth relates to the sanc
 
 harmless_holdings:        # ordinary holding structures on clean clients (not red flags)
   share: 0.40             # share of clients without a planted chain that get one
-  levels: {1: 0.6, 2: 0.3, 3: 0.1}   # how many holding companies are stacked
+  levels: {1: 0.30, 2: 0.25, 3: 0.20, 4: 0.15, 5: 0.10}   # how many holding companies are stacked
   stake_pct: [20, 90]     # share of the client held by the holding company     # share of the client held by the holding company

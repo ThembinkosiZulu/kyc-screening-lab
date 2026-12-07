@@ -1,4 +1,5 @@
 import random
+import argparse
 from pathlib import Path
 
 from generator.config import load_config
@@ -14,7 +15,16 @@ from generator.harmless import add_harmless_holdings
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--seed", type=int, default=None,
+                        help="random seed (default: the one in config.yaml)")
+    parser.add_argument("--out", default=".",
+                        help="folder that receives data/ and answer_key/")
+    args = parser.parse_args()
+
     cfg = load_config()
+    if args.seed is not None:
+        cfg["seed"] = args.seed
     seed = cfg["seed"]
 
     tables = build_clean_dataset(cfg, random.Random(f"{seed}-clean"))
@@ -39,9 +49,9 @@ def main():
     tables["sanctions_list"] = sanctions[["sanction_id", "full_name", "date_of_birth", "country"]]
     tables["high_risk_countries"] = pd.DataFrame({"country": cfg["high_risk_countries"]})
 
-    out, key_dir = Path("data"), Path("answer_key")
-    out.mkdir(exist_ok=True)
-    key_dir.mkdir(exist_ok=True)
+    out, key_dir = Path(args.out) / "data", Path(args.out) / "answer_key"
+    out.mkdir(parents=True, exist_ok=True)
+    key_dir.mkdir(parents=True, exist_ok=True)
 
     for name, df in tables.items():
         df.to_csv(out / f"{name}.csv", index=False)

@@ -3,7 +3,7 @@ from pathlib import Path
 
 from evaluation.evaluate_all import evaluate_alerts
 from evaluation.name_metrics import load_key
-from evaluation.report_tables import build_taxonomy, evasion_check, recall_by_period
+from evaluation.report_tables import build_taxonomy, evasion_check, recall_by_period, evasion_monitor
 from generator.config import load_config
 from screener import settings
 from screener.data import load_data
@@ -42,8 +42,9 @@ print("\n   Recall per block of 4 periods (row label = first period of the block
 print(blocks.to_string())
 
 check = evasion_check(alerts, key, companies, settings.DEPTH_CAP)
+monitor = evasion_monitor(alerts, key, companies, settings.DEPTH_CAP)
 print("\n4. EVASION EVENT DETECTION")
-for name, value in check.items():
+for name, value in {**check, **monitor}.items():
     print(f"   {name}: {value}")
 
-Path("outputs/evasion_check.json").write_text(json.dumps(check, default=int))
+Path("outputs/evasion_check.json").write_text(json.dumps({**check, **monitor}, default=int))

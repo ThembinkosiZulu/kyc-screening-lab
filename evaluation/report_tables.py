@@ -129,3 +129,36 @@ def evasion_check(alerts, key, companies, cap):
         "deep_chains_flagged": len(deep & flagged),
         "signals_total": len(flagged),
     }
+
+def evasion_monitor(alerts, key, companies, cap,
+                    baseline_periods=13, allowance=0.5, limit=3.0):
+    """Watch the number of 'untraceable structure' alerts per period and raise an
+    alarm when it climbs above its early level (a one-sided CUSUM).
+    The monitor uses only the alerts. The answer key is used afterwards, to say
+    when the evasion really began."""
+    period_of = dict(zip(companies["company_id"], companies["period"]))
+    last = int(companies["period"].max())
+    signals = alerts[alerts["flag_type"] == "untraceable_structure"]
+    counts = signals.groupby("period").size().reindex(range(1, last + 1), fill_value=0)
+    baseline = float(counts.loc[1:baseline_periods].mean())
+
+    total, alarm = 0.0, None
+    for period, count in counts.items():
+        total = max(0.0, total + count - baseline - allowance)
+        if period > baseline_periods and total > limit:
+            alarm = int(period)
+            break
+
+    chains = key[key["flag_type"].isin(["hidden_owner", "near_miss_chain"])]
+    deep = {r.company_id for r in chains.itertuples() if json.loads(r.details)["depth"] > cap}
+    first_deep = int(min(period_of[c] for c in deep)) if deep else None
+    delay = alarm - first_deep if alarm is not None and first_deep is not None else None
+    return {
+        "baseline_alerts_per_period": round(baseline, 2),
+        "alarm_period": alarm,
+        "first_deep_chain_period": first_deep,
+        "alarm_delay_in_periods": delay,
+        "deep_chains_planted": len(deep),
+        "deep_chains_flagged": len(deep & set(signals["company_id"])),
+        "untraceable_alerts_total": int(signals["company_id"].nunique()),
+    }

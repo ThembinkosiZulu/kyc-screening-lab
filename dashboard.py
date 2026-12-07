@@ -25,7 +25,7 @@ FLAG_NAMES = {
     "hidden_owner": "Hidden owner",
     "document_mismatch": "Document mismatch",
     "high_risk_location": "High-risk location",
-    "untraceable_structure": "Untraceable structure (evasion signal)",
+    "untraceable_structure": "Untraceable structure (long chain)",
 }
 
 
@@ -49,8 +49,7 @@ def load():
         "taxonomy": pd.read_csv(OUT / "error_taxonomy_summary.csv"),
         "evasion": json.loads((OUT / "evasion_check.json").read_text()),
         "sweep": optional_csv("name_threshold_sweep.csv"),
-        "ml_cv": optional_csv("ml_vs_rules_cv.csv"),
-        "ml_time": optional_csv("ml_vs_rules_evasion.csv"),
+        "holdout": optional_csv("holdout_results.csv"),
         "companies": pd.read_csv("data/companies.csv"),
         "links": pd.read_csv("data/ownership_links.csv"),
         "persons": pd.read_csv("data/persons.csv", dtype={"date_of_birth": str}),
@@ -86,48 +85,61 @@ def one(flag):
     return summary[summary["flag"] == flag].iloc[0]
 
 
-sanc, doc, loc = one("sanctions_match"), one("document_mismatch"), one("high_risk_location")
-hid = phase_table[(phase_table["flag"] == "hidden_owner")
-                  & (phase_table["phase"] == "before evasion")].iloc[0]
-delay = evasion.get("delay_in_periods")
-if delay is None:
-    noticed = "Not noticed"
-elif delay == 0:
-    noticed = "Same period"
-else:
-    noticed = f"{delay} period(s) later"
+def phase_row(name):
+    return phase_table[(phase_table["flag"] == "hidden_owner")
+                       & (phase_table["phase"] == name)].iloc[0]
+
+
+sanc, hid = one("sanctions_match"), one("hidden_owner")
+doc, loc = one("document_mismatch"), one("high_risk_location")
+before, after = phase_row("before evasion"), phase_row("from evasion period")
+alarm = evasion.get("alarm_period")
+first_deep = evasion.get("first_deep_chain_period")
 
 k1, k2, k3, k4, k5 = st.columns(5)
-k1.metric("Sanctions matches caught", f"{sanc['recall']:.0%}",
-          f"{int(sanc['true_positives'])} of {int(sanc['planted'])}", delta_color="off")
-k2.metric("Hidden owners found (within tracing depth)", f"{hid['recall']:.0%}",
-          f"{int(hid['caught'])} of {int(hid['planted'])}", delta_color="off")
-k3.metric("Document mismatches caught", f"{doc['recall']:.0%}",
-          f"{int(doc['true_positives'])} of {int(doc['planted'])}", delta_color="off")
-k4.metric("High-risk locations caught", f"{loc['recall']:.0%}",
-          f"{int(loc['true_positives'])} of {int(loc['planted'])}", delta_color="off")
-k5.metric("Evasion event noticed", noticed,
-          f"{evasion.get('deep_chains_flagged')} of {evasion.get('deep_chains_planted')} "
-          f"deep chains flagged", delta_color="off")
+k1.metric("Sanctions matches caught",
+          f"{int(sanc['true_positives'])} of {int(sanc['planted'])}",
+          f"{int(sanc['false_alarms'])} false alarms", delta_color="off")
+k2.metric("Hidden owners found",
+          f"{int(hid['true_positives'])} of {int(hid['planted'])}",
+          f"{int(before['caught'])} of {int(before['planted'])} within tracing depth, "
+          f"{int(after['caught'])} of {int(after['planted'])} after the evasion event",
+          delta_color="off")
+k3.metric("Document mismatches caught",
+          f"{int(doc['true_positives'])} of {int(doc['planted'])}",
+          f"{int(doc['false_alarms'])} false alarms", delta_color="off")
+k4.metric("High-risk locations caught",
+          f"{int(loc['true_positives'])} of {int(loc['planted'])}",
+          f"{int(loc['false_alarms'])} false alarms", delta_color="off")
+if alarm is None:
+    k5.metric("Evasion alarm", "None raised", "the monitor did not fire", delta_color="off")
+else:
+    gap = None if first_deep is None else int(alarm) - int(first_deep)
+    k5.metric("Evasion alarm", f"Period {int(alarm)}",
+              None if gap is None else f"{gap} period(s) after the first deep chain",
+              delta_color="off")
 
 tab_over, tab_sweep, tab_evasion, tab_chain, tab_ml, tab_queue = st.tabs([
     "Overview", "Name threshold trade-off", "Evasion event",
     "Ownership chain view", "Rules vs ML", "Alert queue"])
 
 with tab_over:
-    st.subheader("What was planted, what was caught, what was falsely raised")
-    show = summary[["flag_nice", "planted", "alerted", "true_positives", "missed",
-                    "false_alarms", "recall", "precision", "planted_rate_pct",
-                    "detected_rate_pct", "diff_pp", "within_2pp"]].rename(columns={
-        "flag_nice": "Flag type", "planted": "Planted", "alerted": "Alerts raised",
-        "true_positives": "Correct alerts", "missed": "Missed",
-        "false_alarms": "False alarms", "recall": "Caught (recall)",
-        "precision": "Alerts that were real (precision)",
-        "planted_rate_pct": "Planted rate (%)", "detected_rate_pct": "Detected rate (%)",
-        "diff_pp": "Difference (points)", "within_2pp": "Within 2 points?"})
-    st.bar_chart(show.set_index("Flag type")[["Caught (recall)",
-                                              "Alerts that were real (precision)"]])
+    st.subheader("Detailed numbers")
+    detail = summary.assign(
+        recall_ok=summary["recall"].ge(0.95).map({True: "✔", False: "✘"}),
+        rate_ok=summary["within_2pp"].map({True: "✔", False: "✘"}))
+    show = detail[["flag_nice", "planted", "true_positives", "missed", "false_alarms",
+                   "recall", "precision", "planted_rate_pct", "detected_rate_pct",
+                   "recall_ok", "rate_ok"]].rename(columns={
+        "flag_nice": "Flag type", "planted": "Planted", "true_positives": "Caught",
+        "missed": "Missed", "false_alarms": "False alarms", "recall": "Recall",
+        "precision": "Precision", "planted_rate_pct": "Planted rate (%)",
+        "detected_rate_pct": "Detected rate (%)",
+        "recall_ok": "Recall of at least 95%?", "rate_ok": "Rate within 2 points?"})
     st.dataframe(show.round(3), hide_index=True)
+    st.caption("✔ meets the target, ✘ does not. Hidden owners fall short only because "
+               "criminals use chains longer than the screener follows from the evasion "
+               "period onwards.")
 
     st.subheader("Why cases were missed or falsely raised")
     tax = d["taxonomy"].assign(flag=lambda t: t["flag"].map(nice))
@@ -187,14 +199,19 @@ with tab_evasion:
                                     aggfunc="count", fill_value=0).rename(columns=nice)
     st.bar_chart(per_period)
 
-    first_deep, first_signal = evasion.get("first_deep_chain_period"), evasion.get("first_signal_period")
-    if first_deep is not None and first_signal is not None:
-        st.write(f"The first client with an over-long chain was onboarded in period "
-                 f"{first_deep}. The 'untraceable structure' alert first fired in period "
-                 f"{first_signal}. {evasion['deep_chains_flagged']} of "
-                 f"{evasion['deep_chains_planted']} such chains were flagged.")
+    base = evasion.get("baseline_alerts_per_period", 0)
+    if alarm is not None and first_deep is not None:
+        st.write(f"Before the event, ordinary clients with long chains raised about {base} "
+                 f"'untraceable structure' alerts per period. The monitor raised an alarm "
+                 f"in period {int(alarm)}. The first planted deep chain was onboarded in "
+                 f"period {int(first_deep)}, so the alarm came "
+                 f"{int(alarm) - int(first_deep)} period(s) later.")
     else:
-        st.write("No clients have chains deeper than the tracing cap.")
+        st.write("The monitor did not raise an alarm.")
+    st.write(f"{evasion.get('deep_chains_flagged', 0)} of "
+             f"{evasion.get('deep_chains_planted', 0)} planted deep chains were flagged for "
+             f"manual review, together with ordinary long chains "
+             f"({evasion.get('untraceable_alerts_total', 0)} clients in all).")
 
 with tab_chain:
     st.subheader("Ownership chain above a client")
@@ -211,50 +228,22 @@ with tab_chain:
 
 with tab_ml:
     st.subheader("Does a machine-learning model beat the rules?")
-    ml = d["ml_cv"]
-    if ml is None:
-        st.info("Run  python run_ml_comparison.py  to create the comparison.")
+    hold = d["holdout"]
+    if hold is None:
+        st.info("Run  python run_holdout_evaluation.py  to create this comparison.")
     else:
-        ml = ml.assign(flag_nice=ml["flag"].map(nice))
-        st.caption("Tested on companies the model had not seen (5-fold cross-validation).")
-        for metric, title in [("recall", "Real cases caught (recall)"),
-                              ("precision", "Alerts that were real (precision)")]:
-            st.markdown(f"**{title}**")
-            chart = alt.Chart(ml).mark_bar().encode(
-                column=alt.Column("flag_nice:N", title=None),
-                x=alt.X("method:N", title=None, axis=None),
-                y=alt.Y(f"{metric}:Q", title=None, scale=alt.Scale(domain=[0, 1])),
-                color=alt.Color("method:N", title="Method"))
-            st.altair_chart(chart)
-        st.warning("Hidden owner: the model leans on 'has a holding company', which in this "
-                   "synthetic data only happens for planted cases. The fair comparison is "
-                   "the rules plus the untraceable-structure signal.")
-        st.dataframe(ml[["flag_nice", "method", "tp", "fp", "fn", "recall", "precision"]]
-                     .rename(columns={"flag_nice": "Flag type", "method": "Method",
-                                      "tp": "Correct", "fp": "False alarms", "fn": "Missed",
-                                      "recall": "Recall", "precision": "Precision"}).round(3),
-                     hide_index=True)
-        t = d["ml_time"]
-        if t is not None:
-            with st.expander("Learn before the evasion period, test after it"):
-                st.dataframe(t.assign(flag=t["flag"].map(nice)).round(3), hide_index=True)
-
-fair = optional_csv("fair_comparison_curves.csv")
-if fair is not None:
-    with tab_ml:
-        st.subheader("Sanctions at the same strictness")
-        st.caption("Each point is one setting of the rules (name threshold) or of the ML "
-                   "model (probability cut-off). Further up and to the right is better.")
-        curve = alt.Chart(fair.dropna(subset=["precision"])).mark_line(point=True).encode(
-            x=alt.X("recall:Q", title="Real matches caught (recall)",
-                    scale=alt.Scale(domain=[0.5, 1])),
-            y=alt.Y("precision:Q", title="Alerts that were real (precision)",
-                    scale=alt.Scale(domain=[0, 1])),
-            color=alt.Color("method:N", title="Method"),
-            order="setting:Q",
-            tooltip=["method", "setting", "alerts", "recall", "precision"])
-        st.altair_chart(curve, use_container_width=True)
-
+        st.caption(f"Every setting was chosen on one dataset, then tested on "
+                   f"{int(hold['datasets'].iloc[0])} new datasets built with different "
+                   f"random seeds. Numbers are pooled over those datasets.")
+        view = hold.assign(flag=hold["flag"].map(nice)).rename(columns={
+            "flag": "Flag type", "method": "Method", "recall": "Recall",
+            "precision": "Precision", "recall_min": "Lowest recall (one dataset)",
+            "recall_max": "Highest recall (one dataset)",
+            "false_alarms_per_dataset": "False alarms per dataset",
+            "missed_per_dataset": "Missed per dataset", "datasets": "Datasets"})
+        st.dataframe(view.round(3), hide_index=True)
+        st.warning("Hidden owner: the model can lean on how the holding structure looks. "
+                   "The fairer baseline is the rules plus the long-chain alert.")
 
 with tab_queue:
     st.subheader("Alert queue")

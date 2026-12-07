@@ -1,0 +1,56 @@
+seed,flag,method,tp,fp,fn
+seed101,sanctions_match,rules (settings 60 / step 10),48,35,0
+seed101,sanctions_match,ML (cut-off 0.5),45,6,3
+seed101,sanctions_match,rules tuned on the development data,46,8,2
+seed101,sanctions_match,ML tuned on the development data,45,6,3
+seed101,hidden_owner,rules (settings 60 / step 10),24,0,16
+seed101,hidden_owner,ML (cut-off 0.5),38,3,2
+seed101,hidden_owner,rules + untraceable alert,40,54,0
+seed101,document_mismatch,rules (settings 60 / step 10),32,0,0
+seed101,document_mismatch,ML (cut-off 0.5),23,0,9
+seed101,high_risk_location,rules (settings 60 / step 10),27,0,1
+seed101,high_risk_location,ML (cut-off 0.5),25,0,3
+seed102,sanctions_match,rules (settings 60 / step 10),44,26,4
+seed102,sanctions_match,ML (cut-off 0.5),45,5,3
+seed102,sanctions_match,rules tuned on the development data,44,9,4
+seed102,sanctions_match,ML tuned on the development data,45,7,3
+seed102,hidden_owner,rules (settings 60 / step 10),19,0,21
+seed102,hidden_owner,ML (cut-off 0.5),33,4,7
+seed102,hidden_owner,rules + untraceable alert,40,52,0
+seed102,document_mismatch,rules (settings 60 / step 10),32,0,0
+seed102,document_mismatch,ML (cut-off 0.5),23,0,9
+seed102,high_risk_location,rules (settings 60 / step 10),28,0,0
+seed102,high_risk_location,ML (cut-off 0.5),27,0,1
+seed103,sanctions_match,rules (settings 60 / step 10),47,26,1
+seed103,sanctions_match,ML (cut-off 0.5),44,3,4
+seed103,sanctions_match,rules tuned on the development data,46,5,2
+seed103,sanctions_match,ML tuned on the development data,45,3,3
+seed103,hidden_owner,rules (settings 60 / step 10),20,0,20
+seed103,hidden_owner,ML (cut-off 0.5),38,6,2
+seed103,hidden_owner,rules + untraceable alert,40,39,0
+seed103,document_mismatch,rules (settings 60 / step 10),32,0,0
+seed103,document_mismatch,ML (cut-off 0.5),22,0,10
+seed103,high_risk_location,rules (settings 60 / step 10),27,0,1
+seed103,high_risk_location,ML (cut-off 0.5),27,0,1
+seed104,sanctions_match,rules (settings 60 / step 10),46,33,2
+seed104,sanctions_match,ML (cut-off 0.5),42,8,6
+seed104,sanctions_match,rules tuned on the development data,45,11,3
+seed104,sanctions_match,ML tuned on the development data,43,10,5
+seed104,hidden_owner,rules (settings 60 / step 10),21,0,19
+seed104,hidden_owner,ML (cut-off 0.5),36,14,4
+seed104,hidden_owner,rules + untraceable alert,40,51,0
+seed104,document_mismatch,rules (settings 60 / step 10),32,0,0
+seed104,document_mismatch,ML (cut-off 0.5),25,0,7
+seed104,high_risk_location,rules (settings 60 / step 10),28,0,0
+seed104,high_risk_location,ML (cut-off 0.5),27,0,1
+seed105,sanctions_match,rules (settings 60 / step 10),46,21,2
+seed105,sanctions_match,ML (cut-off 0.5),44,4,4
+seed105,sanctions_match,rules tuned on the development data,45,5,3
+seed105,sanctions_match,ML tuned on the development data,45,5,3
+seed105,hidden_owner,rules (settings 60 / step 10),23,0,17
+seed105,hidden_owner,ML (cut-off 0.5),38,6,2
+seed105,hidden_owner,rules + untraceable alert,40,39,0
+seed105,document_mismatch,rules (settings 60 / step 10),32,0,0
+seed105,document_mismatch,ML (cut-off 0.5),25,0,7
+seed105,high_risk_location,rules (settings 60 / step 10),28,0,0
+seed105,high_risk_location,ML (cut-off 0.5),27,0,1

@@ -594,214 +594,359 @@ CO-000592,Northfield Holdings Inc,FAKE-ELB-383526,Elbany,40,False
 CO-000593,Alder Ventures Inc,FAKE-DUN-662284,Dunmark,10,False
 CO-000594,Harbor Partners Ltd,FAKE-ORS-139502,Orsova,10,False
 CO-000595,Lumen Holdings Co,FAKE-ORS-615595,Orsova,10,False
-CO-000596,Alder Investments Ltd,FAKE-ORS-882582,Orsova,51,False
-CO-000597,Juniper Investments Inc,FAKE-ORS-039913,Orsova,15,False
-CO-000598,Cedar Capital Ltd,FAKE-NOR-644886,Norvia,30,False
-CO-000599,Juniper Ventures Group,FAKE-DUN-516262,Dunmark,50,False
-CO-000600,Ember Capital Co,FAKE-ELB-814346,Elbany,50,False
-CO-000601,Ivory Holdings Ltd,FAKE-NOR-735574,Norvia,52,False
-CO-000602,Orchid Holdings Inc,FAKE-ELB-494750,Elbany,30,False
-CO-000603,Alder Ventures Ltd,FAKE-NOR-698941,Norvia,25,False
-CO-000604,Falcon Holdings Ltd,FAKE-DUN-048934,Dunmark,33,False
-CO-000605,Ivory Investments Co,FAKE-ORS-524743,Orsova,33,False
-CO-000606,Northfield Capital Ltd,FAKE-ORS-736884,Orsova,2,False
-CO-000607,Ivory Investments Inc,FAKE-CAS-046271,Castren,41,False
-CO-000608,Ivory Holdings Group,FAKE-DUN-791162,Dunmark,19,False
-CO-000609,Ivory Holdings Inc,FAKE-NOR-760721,Norvia,40,False
-CO-000610,Harbor Investments Ltd,FAKE-CAS-335667,Castren,40,False
-CO-000611,Delta Investments Inc,FAKE-NOR-381810,Norvia,25,False
-CO-000612,Granite Ventures Inc,FAKE-DUN-915561,Dunmark,34,False
-CO-000613,Kestrel Ventures Co,FAKE-VEL-873785,Veluna,38,False
-CO-000614,Lumen Partners Co,FAKE-VEL-768510,Veluna,44,False
-CO-000615,Juniper Investments Ltd,FAKE-NOR-463857,Norvia,36,False
-CO-000616,Falcon Capital Ltd,FAKE-NOR-556204,Norvia,43,False
-CO-000617,Pinnacle Partners Co,FAKE-DUN-680621,Dunmark,43,False
-CO-000618,Lumen Partners Ltd,FAKE-CAS-444987,Castren,45,False
-CO-000619,Northfield Capital Group,FAKE-ORS-106138,Orsova,45,False
-CO-000620,Orchid Ventures Group,FAKE-ELB-421785,Elbany,11,False
-CO-000621,Falcon Ventures Group,FAKE-ORS-758830,Orsova,8,False
-CO-000622,Delta Ventures Group,FAKE-ORS-757883,Orsova,26,False
-CO-000623,Cedar Investments Ltd,FAKE-ORS-270450,Orsova,22,False
-CO-000624,Northfield Partners Group,FAKE-NOR-548019,Norvia,22,False
-CO-000625,Cedar Investments Group,FAKE-DUN-928027,Dunmark,3,False
-CO-000626,Ivory Capital Co,FAKE-ORS-509491,Orsova,3,False
-CO-000627,Alder Investments Inc,FAKE-CAS-554443,Castren,36,False
-CO-000628,Meridian Capital Inc,FAKE-NOR-461748,Norvia,27,False
-CO-000629,Northfield Ventures Co,FAKE-CAS-750506,Castren,27,False
-CO-000630,Ember Ventures Inc,FAKE-CAS-096092,Castren,6,False
-CO-000631,Northfield Capital Co,FAKE-VEL-030425,Veluna,6,False
-CO-000632,Granite Investments Inc,FAKE-DUN-628827,Dunmark,51,False
-CO-000633,Harbor Ventures Co,FAKE-ELB-115222,Elbany,4,False
-CO-000634,Lumen Investments Group,FAKE-NOR-703348,Norvia,4,False
-CO-000635,Ivory Ventures Group,FAKE-DUN-542961,Dunmark,4,False
-CO-000636,Kestrel Investments Ltd,FAKE-ORS-396125,Orsova,33,False
-CO-000637,Juniper Capital Ltd,FAKE-NOR-796383,Norvia,33,False
-CO-000638,Harbor Capital Group,FAKE-ORS-932866,Orsova,35,False
-CO-000639,Delta Ventures Co,FAKE-ORS-085495,Orsova,35,False
-CO-000640,Alder Ventures Group,FAKE-CAS-950519,Castren,9,False
-CO-000641,Orchid Investments Co,FAKE-ORS-104010,Orsova,9,False
-CO-000642,Pinnacle Holdings Ltd,FAKE-ORS-117206,Orsova,31,False
-CO-000643,Lumen Ventures Group,FAKE-ELB-628676,Elbany,42,False
-CO-000644,Lumen Investments Co,FAKE-NOR-041908,Norvia,23,False
-CO-000645,Cedar Partners Inc,FAKE-ORS-230443,Orsova,23,False
-CO-000646,Meridian Partners Inc,FAKE-ELB-906140,Elbany,23,False
-CO-000647,Bright Partners Ltd,FAKE-ORS-525250,Orsova,14,False
-CO-000648,Alder Capital Co,FAKE-DUN-423265,Dunmark,14,False
-CO-000649,Pinnacle Ventures Co,FAKE-NOR-468429,Norvia,52,False
-CO-000650,Ember Partners Ltd,FAKE-DUN-264493,Dunmark,52,False
-CO-000651,Delta Holdings Co,FAKE-NOR-704841,Norvia,52,False
-CO-000652,Ivory Ventures Co,FAKE-CAS-915282,Castren,20,False
-CO-000653,Pinnacle Ventures Group,FAKE-ORS-214749,Orsova,20,False
-CO-000654,Falcon Holdings Group,FAKE-NOR-989488,Norvia,6,False
-CO-000655,Cedar Ventures Inc,FAKE-ORS-377181,Orsova,6,False
-CO-000656,Meridian Capital Group,FAKE-NOR-664648,Norvia,37,False
-CO-000657,Alder Investments Co,FAKE-ELB-880981,Elbany,37,False
-CO-000658,Cedar Partners Co,FAKE-DUN-344973,Dunmark,24,False
-CO-000659,Falcon Holdings Inc,FAKE-CAS-038424,Castren,24,False
-CO-000660,Granite Partners Group,FAKE-DUN-684188,Dunmark,32,False
-CO-000661,Meridian Ventures Ltd,FAKE-VEL-551144,Veluna,35,False
-CO-000662,Falcon Ventures Co,FAKE-ELB-126681,Elbany,26,False
-CO-000663,Alder Capital Group,FAKE-VEL-284763,Veluna,38,False
-CO-000664,Alder Partners Inc,FAKE-ELB-255654,Elbany,38,False
-CO-000665,Bright Holdings Group,FAKE-ELB-254179,Elbany,17,False
-CO-000666,Ember Holdings Inc,FAKE-NOR-572443,Norvia,1,False
-CO-000667,Bright Partners Group,FAKE-NOR-956347,Norvia,20,False
-CO-000668,Ember Partners Inc,FAKE-ORS-371268,Orsova,20,False
-CO-000669,Delta Holdings Group,FAKE-VEL-929051,Veluna,22,False
-CO-000670,Northfield Holdings Group,FAKE-ORS-477394,Orsova,22,False
-CO-000671,Granite Holdings Co,FAKE-CAS-788571,Castren,22,False
-CO-000672,Bright Investments Ltd,FAKE-DUN-853553,Dunmark,1,False
-CO-000673,Northfield Ventures Group,FAKE-ORS-019692,Orsova,1,False
-CO-000674,Cedar Holdings Group,FAKE-ELB-237892,Elbany,2,False
-CO-000675,Pinnacle Capital Co,FAKE-VEL-985200,Veluna,2,False
-CO-000676,Delta Investments Co,FAKE-NOR-837681,Norvia,13,False
-CO-000677,Alder Partners Co,FAKE-CAS-584973,Castren,24,False
-CO-000678,Juniper Investments Group,FAKE-ORS-386758,Orsova,24,False
-CO-000679,Harbor Holdings Inc,FAKE-ORS-283281,Orsova,24,False
-CO-000680,Ivory Investments Ltd,FAKE-CAS-413222,Castren,41,False
-CO-000681,Cedar Capital Inc,FAKE-CAS-882609,Castren,7,False
-CO-000682,Bright Partners Inc,FAKE-ELB-722236,Elbany,7,False
-CO-000683,Ember Ventures Ltd,FAKE-CAS-666594,Castren,12,False
-CO-000684,Northfield Investments Ltd,FAKE-VEL-883179,Veluna,12,False
-CO-000685,Harbor Holdings Ltd,FAKE-CAS-254483,Castren,39,False
-CO-000686,Orchid Partners Co,FAKE-DUN-157701,Dunmark,39,False
-CO-000687,Harbor Investments Co,FAKE-VEL-025941,Veluna,2,False
-CO-000688,Granite Holdings Ltd,FAKE-ELB-615096,Elbany,8,False
-CO-000689,Cedar Investments Co,FAKE-DUN-640360,Dunmark,8,False
-CO-000690,Orchid Partners Inc,FAKE-NOR-688653,Norvia,8,False
-CO-000691,Falcon Partners Inc,FAKE-DUN-343060,Dunmark,38,False
-CO-000692,Northfield Partners Co,FAKE-VEL-156487,Veluna,49,False
-CO-000693,Harbor Investments Inc,FAKE-NOR-169063,Norvia,49,False
-CO-000694,Pinnacle Investments Inc,FAKE-NOR-662260,Norvia,49,False
-CO-000695,Alder Partners Group,FAKE-NOR-281111,Norvia,18,False
-CO-000696,Bright Ventures Inc,FAKE-CAS-480044,Castren,18,False
-CO-000697,Pinnacle Investments Co,FAKE-ELB-803461,Elbany,11,False
-CO-000698,Kestrel Investments Co,FAKE-ORS-927767,Orsova,29,False
-CO-000699,Alder Holdings Inc,FAKE-NOR-225942,Norvia,50,False
-CO-000700,Ember Capital Inc,FAKE-NOR-809138,Norvia,22,False
-CO-000701,Kestrel Investments Group,FAKE-ORS-355158,Orsova,51,False
-CO-000702,Lumen Partners Group,FAKE-DUN-354120,Dunmark,51,False
-CO-000703,Ember Capital Ltd,FAKE-NOR-311404,Norvia,51,False
-CO-000704,Orchid Ventures Inc,FAKE-DUN-222666,Dunmark,28,False
-CO-000705,Ivory Partners Group,FAKE-NOR-582371,Norvia,33,False
-CO-000706,Kestrel Holdings Ltd,FAKE-NOR-015749,Norvia,33,False
-CO-000707,Ivory Partners Inc,FAKE-CAS-704308,Castren,25,False
-CO-000708,Delta Investments Ltd,FAKE-ORS-796937,Orsova,25,False
-CO-000709,Pinnacle Capital Inc,FAKE-VEL-383903,Veluna,48,False
-CO-000710,Delta Partners Inc,FAKE-ORS-947991,Orsova,13,False
-CO-000711,Kestrel Holdings Co,FAKE-ORS-099991,Orsova,13,False
-CO-000712,Lumen Capital Group,FAKE-NOR-537523,Norvia,13,False
-CO-000713,Orchid Capital Inc,FAKE-ELB-936794,Elbany,46,False
-CO-000714,Cedar Capital Group,FAKE-CAS-262120,Castren,46,False
-CO-000715,Cedar Ventures Group,FAKE-ORS-713433,Orsova,9,False
-CO-000716,Bright Investments 716 Ltd,FAKE-NOR-209479,Norvia,27,False
-CO-000717,Lumen Ventures Co,FAKE-CAS-886444,Castren,27,False
-CO-000718,Meridian Investments 718 Ltd,FAKE-VEL-148212,Veluna,5,False
-CO-000719,Northfield Ventures Inc,FAKE-ELB-281268,Elbany,5,False
-CO-000720,Kestrel Capital 720 Ltd,FAKE-NOR-082852,Norvia,24,False
-CO-000721,Granite Holdings 721 Ltd,FAKE-CAS-351211,Castren,24,False
-CO-000722,Juniper Holdings Ltd,FAKE-ELB-497904,Elbany,24,False
-CO-000723,Northfield Holdings 723 Ltd,FAKE-VEL-701260,Veluna,11,False
-CO-000724,Bright Partners 724 Ltd,FAKE-NOR-450229,Norvia,24,False
-CO-000725,Kestrel Capital Group,FAKE-VEL-338007,Veluna,20,False
-CO-000726,Meridian Holdings Co,FAKE-NOR-009346,Norvia,29,False
-CO-000727,Falcon Capital 727 Ltd,FAKE-ORS-700279,Orsova,7,False
-CO-000728,Granite Ventures 728 Ltd,FAKE-CAS-934574,Castren,7,False
-CO-000729,Alder Ventures 729 Ltd,FAKE-CAS-671402,Castren,25,False
-CO-000730,Lumen Capital 730 Ltd,FAKE-VEL-798728,Veluna,25,False
-CO-000731,Orchid Ventures 731 Ltd,FAKE-DUN-211193,Dunmark,46,False
-CO-000732,Delta Capital 732 Ltd,FAKE-DUN-985433,Dunmark,37,False
-CO-000733,Orchid Partners 733 Ltd,FAKE-ORS-101243,Orsova,10,False
-CO-000734,Alder Investments 734 Ltd,FAKE-NOR-896809,Norvia,12,False
-CO-000735,Juniper Ventures 735 Ltd,FAKE-NOR-866265,Norvia,12,False
-CO-000736,Pinnacle Investments 736 Ltd,FAKE-DUN-230695,Dunmark,38,False
-CO-000737,Alder Ventures 737 Ltd,FAKE-ELB-942206,Elbany,4,False
-CO-000738,Falcon Holdings 738 Ltd,FAKE-NOR-691775,Norvia,4,False
-CO-000739,Juniper Ventures 739 Ltd,FAKE-VEL-693763,Veluna,4,False
-CO-000740,Ember Investments 740 Ltd,FAKE-CAS-868677,Castren,15,False
-CO-000741,Falcon Partners 741 Ltd,FAKE-CAS-169078,Castren,36,False
-CO-000742,Northfield Ventures 742 Ltd,FAKE-VEL-872762,Veluna,41,False
-CO-000743,Delta Ventures 743 Ltd,FAKE-ORS-975825,Orsova,17,False
-CO-000744,Lumen Holdings 744 Ltd,FAKE-DUN-579114,Dunmark,17,False
-CO-000745,Meridian Holdings 745 Ltd,FAKE-ORS-325469,Orsova,46,False
-CO-000746,Orchid Holdings 746 Ltd,FAKE-VEL-951928,Veluna,12,False
-CO-000747,Juniper Holdings 747 Ltd,FAKE-ELB-079206,Elbany,23,False
-CO-000748,Bright Holdings 748 Ltd,FAKE-NOR-391010,Norvia,21,False
-CO-000749,Juniper Investments 749 Ltd,FAKE-ELB-630086,Elbany,28,False
-CO-000750,Orchid Holdings 750 Ltd,FAKE-DUN-723971,Dunmark,52,False
-CO-000751,Harbor Partners 751 Ltd,FAKE-CAS-057990,Castren,52,False
-CO-000752,Harbor Holdings 752 Ltd,FAKE-NOR-212049,Norvia,52,False
-CO-000753,Juniper Investments 753 Ltd,FAKE-DUN-940144,Dunmark,50,False
-CO-000754,Granite Capital 754 Ltd,FAKE-DUN-291547,Dunmark,50,False
-CO-000755,Bright Investments 755 Ltd,FAKE-DUN-078469,Dunmark,6,False
-CO-000756,Alder Capital 756 Ltd,FAKE-CAS-998371,Castren,6,False
-CO-000757,Juniper Capital 757 Ltd,FAKE-ELB-421786,Elbany,43,False
-CO-000758,Meridian Capital 758 Ltd,FAKE-VEL-968387,Veluna,25,False
-CO-000759,Harbor Capital 759 Ltd,FAKE-CAS-288229,Castren,25,False
-CO-000760,Bright Holdings 760 Ltd,FAKE-ELB-270360,Elbany,30,False
-CO-000761,Ember Capital 761 Ltd,FAKE-CAS-516813,Castren,7,False
-CO-000762,Granite Capital 762 Ltd,FAKE-DUN-510291,Dunmark,35,False
-CO-000763,Northfield Ventures 763 Ltd,FAKE-NOR-628418,Norvia,12,False
-CO-000764,Pinnacle Investments 764 Ltd,FAKE-NOR-285726,Norvia,12,False
-CO-000765,Ember Holdings 765 Ltd,FAKE-VEL-121345,Veluna,12,False
-CO-000766,Meridian Investments 766 Ltd,FAKE-NOR-422039,Norvia,47,False
-CO-000767,Kestrel Partners 767 Ltd,FAKE-CAS-777893,Castren,47,False
-CO-000768,Delta Capital 768 Ltd,FAKE-DUN-507169,Dunmark,21,False
-CO-000769,Granite Holdings 769 Ltd,FAKE-DUN-186684,Dunmark,46,False
-CO-000770,Meridian Investments 770 Ltd,FAKE-VEL-296606,Veluna,49,False
-CO-000771,Ember Capital 771 Ltd,FAKE-ELB-638109,Elbany,31,False
-CO-000772,Cedar Ventures 772 Ltd,FAKE-ORS-943321,Orsova,3,False
-CO-000773,Kestrel Capital 773 Ltd,FAKE-VEL-471806,Veluna,28,False
-CO-000774,Cedar Capital 774 Ltd,FAKE-ORS-935030,Orsova,16,False
-CO-000775,Delta Ventures 775 Ltd,FAKE-ELB-319962,Elbany,32,False
-CO-000776,Juniper Holdings 776 Ltd,FAKE-VEL-548535,Veluna,32,False
-CO-000777,Kestrel Partners 777 Ltd,FAKE-CAS-230133,Castren,10,False
-CO-000778,Meridian Partners 778 Ltd,FAKE-ELB-427650,Elbany,10,False
-CO-000779,Ivory Investments 779 Ltd,FAKE-VEL-828830,Veluna,26,False
-CO-000780,Northfield Ventures 780 Ltd,FAKE-CAS-444999,Castren,41,False
-CO-000781,Bright Holdings 781 Ltd,FAKE-ORS-198549,Orsova,41,False
-CO-000782,Bright Partners 782 Ltd,FAKE-CAS-803210,Castren,23,False
-CO-000783,Ivory Holdings 783 Ltd,FAKE-ELB-194128,Elbany,23,False
-CO-000784,Alder Partners 784 Ltd,FAKE-NOR-141084,Norvia,28,False
-CO-000785,Meridian Holdings 785 Ltd,FAKE-ELB-380837,Elbany,20,False
-CO-000786,Lumen Investments 786 Ltd,FAKE-DUN-829098,Dunmark,20,False
-CO-000787,Bright Capital 787 Ltd,FAKE-VEL-604697,Veluna,20,False
-CO-000788,Cedar Holdings 788 Ltd,FAKE-ELB-937696,Elbany,17,False
-CO-000789,Meridian Capital 789 Ltd,FAKE-NOR-302437,Norvia,31,False
-CO-000790,Pinnacle Partners 790 Ltd,FAKE-ELB-568089,Elbany,52,False
-CO-000791,Cedar Investments 791 Ltd,FAKE-DUN-212073,Dunmark,52,False
-CO-000792,Harbor Capital 792 Ltd,FAKE-ELB-210837,Elbany,24,False
-CO-000793,Pinnacle Investments 793 Ltd,FAKE-NOR-140871,Norvia,24,False
-CO-000794,Falcon Holdings 794 Ltd,FAKE-DUN-311009,Dunmark,16,False
-CO-000795,Lumen Partners 795 Ltd,FAKE-VEL-781786,Veluna,16,False
-CO-000796,Ivory Ventures 796 Ltd,FAKE-ELB-151926,Elbany,16,False
-CO-000797,Meridian Holdings 797 Ltd,FAKE-ELB-240312,Elbany,34,False
-CO-000798,Alder Holdings 798 Ltd,FAKE-ORS-437935,Orsova,19,False
-CO-000799,Alder Investments 799 Ltd,FAKE-DUN-914125,Dunmark,19,False
-CO-000800,Falcon Investments 800 Ltd,FAKE-ELB-899889,Elbany,52,False
-CO-000801,Alder Partners 801 Ltd,FAKE-VEL-927314,Veluna,52,False
-CO-000802,Ivory Capital 802 Ltd,FAKE-NOR-947442,Norvia,23,False
-CO-000803,Granite Investments 803 Ltd,FAKE-VEL-875916,Veluna,23,False
-CO-000804,Pinnacle Partners 804 Ltd,FAKE-NOR-364066,Norvia,23,False
-CO-000805,Bright Investments 805 Ltd,FAKE-ORS-343394,Orsova,33,False
-CO-000806,Juniper Investments 806 Ltd,FAKE-NOR-274406,Norvia,33,False
+CO-000596,Delta Partners Inc,FAKE-ORS-712762,Orsova,10,False
+CO-000597,Lumen Partners Group,FAKE-CAS-117597,Castren,10,False
+CO-000598,Ember Ventures Inc,FAKE-ELB-795898,Elbany,51,False
+CO-000599,Ember Partners Inc,FAKE-ELB-253720,Elbany,51,False
+CO-000600,Bright Partners Group,FAKE-VEL-368447,Veluna,51,False
+CO-000601,Kestrel Holdings Co,FAKE-DUN-859115,Dunmark,51,False
+CO-000602,Ember Holdings Inc,FAKE-NOR-102668,Norvia,15,False
+CO-000603,Orchid Partners Co,FAKE-NOR-093190,Norvia,30,False
+CO-000604,Juniper Ventures Group,FAKE-ORS-275543,Orsova,50,False
+CO-000605,Pinnacle Investments Inc,FAKE-NOR-705951,Norvia,50,False
+CO-000606,Ember Capital Co,FAKE-ELB-814346,Elbany,50,False
+CO-000607,Alder Partners Inc,FAKE-NOR-278392,Norvia,52,False
+CO-000608,Pinnacle Partners Co,FAKE-ELB-663337,Elbany,52,False
+CO-000609,Granite Holdings Ltd,FAKE-VEL-965578,Veluna,52,False
+CO-000610,Cedar Capital Ltd,FAKE-VEL-868504,Veluna,30,False
+CO-000611,Ivory Partners Inc,FAKE-DUN-070675,Dunmark,30,False
+CO-000612,Cedar Partners Inc,FAKE-CAS-916116,Castren,30,False
+CO-000613,Kestrel Holdings Ltd,FAKE-ELB-470441,Elbany,25,False
+CO-000614,Falcon Holdings Ltd,FAKE-DUN-048934,Dunmark,25,False
+CO-000615,Kestrel Investments Group,FAKE-NOR-881523,Norvia,33,False
+CO-000616,Delta Holdings Co,FAKE-CAS-006924,Castren,33,False
+CO-000617,Ivory Ventures Co,FAKE-ELB-359596,Elbany,33,False
+CO-000618,Ember Capital Inc,FAKE-ELB-668534,Elbany,33,False
+CO-000619,Cedar Capital Group,FAKE-VEL-039960,Veluna,2,False
+CO-000620,Juniper Investments Ltd,FAKE-CAS-892831,Castren,2,False
+CO-000621,Northfield Holdings Group,FAKE-ELB-448994,Elbany,2,False
+CO-000622,Ivory Holdings Inc,FAKE-NOR-760721,Norvia,2,False
+CO-000623,Harbor Investments Ltd,FAKE-CAS-335667,Castren,2,False
+CO-000624,Juniper Investments Group,FAKE-ORS-549373,Orsova,41,False
+CO-000625,Lumen Investments Group,FAKE-NOR-872120,Norvia,19,False
+CO-000626,Northfield Capital Co,FAKE-NOR-496098,Norvia,40,False
+CO-000627,Pinnacle Holdings Ltd,FAKE-VEL-739751,Veluna,40,False
+CO-000628,Meridian Holdings Co,FAKE-CAS-446106,Castren,25,False
+CO-000629,Meridian Capital Inc,FAKE-ELB-741874,Elbany,25,False
+CO-000630,Ivory Investments Ltd,FAKE-ELB-719163,Elbany,25,False
+CO-000631,Delta Investments Co,FAKE-DUN-465782,Dunmark,25,False
+CO-000632,Orchid Ventures Group,FAKE-ELB-421785,Elbany,34,False
+CO-000633,Delta Investments Ltd,FAKE-VEL-096895,Veluna,38,False
+CO-000634,Alder Capital Co,FAKE-CAS-553985,Castren,38,False
+CO-000635,Falcon Ventures Group,FAKE-ORS-758830,Orsova,38,False
+CO-000636,Bright Partners Ltd,FAKE-VEL-603958,Veluna,38,False
+CO-000637,Meridian Partners Inc,FAKE-ELB-204567,Elbany,44,False
+CO-000638,Lumen Capital Group,FAKE-NOR-691874,Norvia,44,False
+CO-000639,Kestrel Investments Co,FAKE-CAS-629234,Castren,44,False
+CO-000640,Ivory Capital Co,FAKE-ORS-509491,Orsova,36,False
+CO-000641,Northfield Ventures Co,FAKE-VEL-357013,Veluna,36,False
+CO-000642,Lumen Investments Co,FAKE-NOR-337529,Norvia,36,False
+CO-000643,Falcon Ventures Co,FAKE-ORS-572835,Orsova,36,False
+CO-000644,Ivory Investments Inc,FAKE-DUN-382399,Dunmark,43,False
+CO-000645,Kestrel Ventures Co,FAKE-ELB-695732,Elbany,43,False
+CO-000646,Delta Investments Inc,FAKE-ELB-061602,Elbany,45,False
+CO-000647,Pinnacle Capital Inc,FAKE-CAS-549161,Castren,45,False
+CO-000648,Bright Holdings Group,FAKE-ELB-618945,Elbany,11,False
+CO-000649,Northfield Investments Ltd,FAKE-DUN-163819,Dunmark,11,False
+CO-000650,Granite Investments Inc,FAKE-DUN-628827,Dunmark,11,False
+CO-000651,Alder Investments Inc,FAKE-VEL-489406,Veluna,11,False
+CO-000652,Ember Partners Ltd,FAKE-ORS-607022,Orsova,8,False
+CO-000653,Harbor Ventures Co,FAKE-ELB-115222,Elbany,8,False
+CO-000654,Cedar Investments Group,FAKE-NOR-221338,Norvia,8,False
+CO-000655,Cedar Ventures Group,FAKE-DUN-369068,Dunmark,8,False
+CO-000656,Kestrel Investments Ltd,FAKE-ORS-396125,Orsova,26,False
+CO-000657,Ivory Partners Group,FAKE-DUN-688535,Dunmark,22,False
+CO-000658,Falcon Capital Ltd,FAKE-DUN-916005,Dunmark,3,False
+CO-000659,Harbor Capital Group,FAKE-ORS-932866,Orsova,3,False
+CO-000660,Alder Ventures Group,FAKE-CAS-950519,Castren,36,False
+CO-000661,Lumen Partners Ltd,FAKE-VEL-466391,Veluna,36,False
+CO-000662,Pinnacle Investments Co,FAKE-DUN-615441,Dunmark,36,False
+CO-000663,Delta Holdings Group,FAKE-VEL-550789,Veluna,36,False
+CO-000664,Alder Partners Group,FAKE-VEL-134726,Veluna,27,False
+CO-000665,Lumen Ventures Group,FAKE-ELB-628676,Elbany,27,False
+CO-000666,Orchid Holdings Inc,FAKE-DUN-407921,Dunmark,27,False
+CO-000667,Ember Capital Ltd,FAKE-VEL-854974,Veluna,27,False
+CO-000668,Northfield Capital Group,FAKE-VEL-368051,Veluna,6,False
+CO-000669,Cedar Investments Co,FAKE-NOR-368522,Norvia,51,False
+CO-000670,Cedar Ventures Inc,FAKE-NOR-688053,Norvia,51,False
+CO-000671,Ivory Holdings Group,FAKE-NOR-660102,Norvia,51,False
+CO-000672,Falcon Holdings Group,FAKE-NOR-989488,Norvia,4,False
+CO-000673,Harbor Investments Inc,FAKE-ORS-453754,Orsova,33,False
+CO-000674,Delta Ventures Group,FAKE-VEL-956063,Veluna,33,False
+CO-000675,Bright Investments Ltd,FAKE-NOR-459948,Norvia,33,False
+CO-000676,Meridian Capital Group,FAKE-NOR-664648,Norvia,33,False
+CO-000677,Alder Investments Co,FAKE-ELB-880981,Elbany,33,False
+CO-000678,Harbor Holdings Inc,FAKE-CAS-774380,Castren,35,False
+CO-000679,Cedar Partners Co,FAKE-DUN-344973,Dunmark,35,False
+CO-000680,Granite Partners Group,FAKE-ORS-386719,Orsova,9,False
+CO-000681,Pinnacle Ventures Group,FAKE-ELB-718684,Elbany,9,False
+CO-000682,Juniper Holdings Ltd,FAKE-DUN-826693,Dunmark,31,False
+CO-000683,Northfield Partners Co,FAKE-VEL-782761,Veluna,42,False
+CO-000684,Orchid Ventures Inc,FAKE-NOR-317927,Norvia,42,False
+CO-000685,Cedar Capital Inc,FAKE-ELB-758729,Elbany,23,False
+CO-000686,Ivory Holdings Ltd,FAKE-ELB-814950,Elbany,14,False
+CO-000687,Granite Holdings Co,FAKE-CAS-788571,Castren,14,False
+CO-000688,Alder Investments Ltd,FAKE-CAS-755276,Castren,14,False
+CO-000689,Northfield Ventures Group,FAKE-ORS-019692,Orsova,52,False
+CO-000690,Bright Ventures Inc,FAKE-ELB-749464,Elbany,52,False
+CO-000691,Pinnacle Capital Co,FAKE-VEL-985200,Veluna,52,False
+CO-000692,Orchid Capital Inc,FAKE-NOR-036423,Norvia,52,False
+CO-000693,Delta Ventures Co,FAKE-NOR-157558,Norvia,20,False
+CO-000694,Northfield Capital Ltd,FAKE-VEL-690913,Veluna,20,False
+CO-000695,Falcon Partners Inc,FAKE-DUN-049653,Dunmark,20,False
+CO-000696,Orchid Partners Inc,FAKE-VEL-657762,Veluna,20,False
+CO-000697,Cedar Investments Ltd,FAKE-VEL-037496,Veluna,6,False
+CO-000698,Juniper Investments Inc,FAKE-DUN-764701,Dunmark,6,False
+CO-000699,Alder Ventures Ltd,FAKE-ORS-231478,Orsova,6,False
+CO-000700,Bright Partners Inc,FAKE-ELB-722236,Elbany,6,False
+CO-000701,Northfield Partners Group,FAKE-ORS-993232,Orsova,37,False
+CO-000702,Lumen Partners Co,FAKE-ORS-681239,Orsova,37,False
+CO-000703,Orchid Investments Co,FAKE-ORS-735910,Orsova,37,False
+CO-000704,Ivory Investments Co,FAKE-NOR-218463,Norvia,24,False
+CO-000705,Northfield Ventures Inc,FAKE-VEL-660325,Veluna,24,False
+CO-000706,Harbor Holdings Ltd,FAKE-VEL-781804,Veluna,32,False
+CO-000707,Kestrel Capital Group,FAKE-NOR-254913,Norvia,32,False
+CO-000708,Juniper Capital Ltd,FAKE-VEL-927229,Veluna,32,False
+CO-000709,Pinnacle Ventures Co,FAKE-ORS-437918,Orsova,35,False
+CO-000710,Alder Capital Group,FAKE-ELB-580939,Elbany,35,False
+CO-000711,Harbor Investments Co,FAKE-CAS-210419,Castren,26,False
+CO-000712,Granite Ventures Inc,FAKE-CAS-979955,Castren,38,False
+CO-000713,Alder Holdings Inc,FAKE-NOR-225942,Norvia,38,False
+CO-000714,Cedar Holdings Group,FAKE-DUN-487743,Dunmark,17,False
+CO-000715,Falcon Holdings Inc,FAKE-ELB-175876,Elbany,17,False
+CO-000716,Lumen Investments 716 Ltd,FAKE-VEL-042825,Veluna,1,False
+CO-000717,Meridian Ventures Ltd,FAKE-CAS-707059,Castren,1,False
+CO-000718,Ember Ventures Ltd,FAKE-DUN-939148,Dunmark,1,False
+CO-000719,Alder Partners Co,FAKE-VEL-115032,Veluna,1,False
+CO-000720,Ivory Ventures Group,FAKE-ELB-211400,Elbany,1,False
+CO-000721,Kestrel Capital 721 Ltd,FAKE-DUN-061386,Dunmark,20,False
+CO-000722,Alder Investments 722 Ltd,FAKE-NOR-785577,Norvia,22,False
+CO-000723,Lumen Ventures Co,FAKE-CAS-886444,Castren,22,False
+CO-000724,Cedar Capital 724 Ltd,FAKE-ORS-298346,Orsova,22,False
+CO-000725,Granite Capital 725 Ltd,FAKE-CAS-529992,Castren,22,False
+CO-000726,Falcon Investments 726 Ltd,FAKE-ELB-935517,Elbany,1,False
+CO-000727,Delta Capital 727 Ltd,FAKE-NOR-293626,Norvia,1,False
+CO-000728,Delta Holdings 728 Ltd,FAKE-NOR-856811,Norvia,1,False
+CO-000729,Bright Partners 729 Ltd,FAKE-NOR-450229,Norvia,2,False
+CO-000730,Harbor Partners 730 Ltd,FAKE-CAS-923265,Castren,13,False
+CO-000731,Falcon Investments 731 Ltd,FAKE-ELB-543042,Elbany,24,False
+CO-000732,Harbor Holdings 732 Ltd,FAKE-VEL-602701,Veluna,41,False
+CO-000733,Lumen Capital 733 Ltd,FAKE-ORS-195812,Orsova,7,False
+CO-000734,Ember Partners 734 Ltd,FAKE-DUN-571187,Dunmark,7,False
+CO-000735,Meridian Partners 735 Ltd,FAKE-ORS-039181,Orsova,7,False
+CO-000736,Pinnacle Investments 736 Ltd,FAKE-CAS-035466,Castren,7,False
+CO-000737,Ember Holdings 737 Ltd,FAKE-ELB-113689,Elbany,12,False
+CO-000738,Falcon Holdings 738 Ltd,FAKE-DUN-625041,Dunmark,12,False
+CO-000739,Delta Investments 739 Ltd,FAKE-CAS-837598,Castren,12,False
+CO-000740,Pinnacle Partners 740 Ltd,FAKE-ORS-303928,Orsova,12,False
+CO-000741,Alder Ventures 741 Ltd,FAKE-ELB-020518,Elbany,39,False
+CO-000742,Granite Holdings 742 Ltd,FAKE-ELB-982103,Elbany,39,False
+CO-000743,Meridian Partners 743 Ltd,FAKE-DUN-355192,Dunmark,2,False
+CO-000744,Granite Holdings 744 Ltd,FAKE-ORS-336393,Orsova,2,False
+CO-000745,Granite Holdings 745 Ltd,FAKE-VEL-298895,Veluna,2,False
+CO-000746,Kestrel Ventures 746 Ltd,FAKE-DUN-082909,Dunmark,2,False
+CO-000747,Orchid Holdings 747 Ltd,FAKE-DUN-536327,Dunmark,8,False
+CO-000748,Lumen Partners 748 Ltd,FAKE-NOR-074833,Norvia,8,False
+CO-000749,Falcon Capital 749 Ltd,FAKE-NOR-872175,Norvia,8,False
+CO-000750,Meridian Investments 750 Ltd,FAKE-DUN-729124,Dunmark,8,False
+CO-000751,Alder Capital 751 Ltd,FAKE-ELB-178360,Elbany,38,False
+CO-000752,Meridian Investments 752 Ltd,FAKE-DUN-695420,Dunmark,38,False
+CO-000753,Ivory Capital 753 Ltd,FAKE-VEL-949670,Veluna,49,False
+CO-000754,Orchid Investments 754 Ltd,FAKE-NOR-153701,Norvia,49,False
+CO-000755,Cedar Investments 755 Ltd,FAKE-ELB-973661,Elbany,49,False
+CO-000756,Falcon Holdings 756 Ltd,FAKE-CAS-145881,Castren,18,False
+CO-000757,Ember Holdings 757 Ltd,FAKE-ORS-140718,Orsova,18,False
+CO-000758,Harbor Partners 758 Ltd,FAKE-CAS-148153,Castren,11,False
+CO-000759,Cedar Holdings 759 Ltd,FAKE-CAS-137041,Castren,11,False
+CO-000760,Kestrel Capital 760 Ltd,FAKE-ELB-465358,Elbany,11,False
+CO-000761,Bright Ventures 761 Ltd,FAKE-DUN-680838,Dunmark,29,False
+CO-000762,Bright Ventures 762 Ltd,FAKE-CAS-874005,Castren,29,False
+CO-000763,Meridian Investments 763 Ltd,FAKE-NOR-970946,Norvia,29,False
+CO-000764,Cedar Holdings 764 Ltd,FAKE-VEL-632975,Veluna,29,False
+CO-000765,Alder Holdings 765 Ltd,FAKE-ELB-540419,Elbany,50,False
+CO-000766,Orchid Capital 766 Ltd,FAKE-ELB-805747,Elbany,50,False
+CO-000767,Orchid Ventures 767 Ltd,FAKE-VEL-145671,Veluna,50,False
+CO-000768,Lumen Holdings 768 Ltd,FAKE-CAS-448855,Castren,50,False
+CO-000769,Granite Investments 769 Ltd,FAKE-ORS-605766,Orsova,22,False
+CO-000770,Harbor Partners 770 Ltd,FAKE-ELB-892982,Elbany,22,False
+CO-000771,Granite Ventures 771 Ltd,FAKE-ELB-875715,Elbany,51,False
+CO-000772,Pinnacle Holdings 772 Ltd,FAKE-VEL-442915,Veluna,51,False
+CO-000773,Bright Holdings 773 Ltd,FAKE-CAS-926241,Castren,51,False
+CO-000774,Ember Investments 774 Ltd,FAKE-VEL-639501,Veluna,51,False
+CO-000775,Alder Capital 775 Ltd,FAKE-ORS-546947,Orsova,28,False
+CO-000776,Juniper Investments 776 Ltd,FAKE-NOR-610560,Norvia,28,False
+CO-000777,Kestrel Capital 777 Ltd,FAKE-DUN-973343,Dunmark,28,False
+CO-000778,Northfield Holdings 778 Ltd,FAKE-ELB-372343,Elbany,33,False
+CO-000779,Pinnacle Ventures 779 Ltd,FAKE-ORS-073399,Orsova,25,False
+CO-000780,Juniper Ventures 780 Ltd,FAKE-NOR-666813,Norvia,25,False
+CO-000781,Alder Capital 781 Ltd,FAKE-ORS-053914,Orsova,25,False
+CO-000782,Falcon Capital 782 Ltd,FAKE-ORS-712886,Orsova,25,False
+CO-000783,Meridian Holdings 783 Ltd,FAKE-CAS-842418,Castren,25,False
+CO-000784,Pinnacle Investments 784 Ltd,FAKE-ORS-768026,Orsova,48,False
+CO-000785,Juniper Partners 785 Ltd,FAKE-CAS-985076,Castren,48,False
+CO-000786,Northfield Investments 786 Ltd,FAKE-NOR-114307,Norvia,48,False
+CO-000787,Kestrel Partners 787 Ltd,FAKE-VEL-008672,Veluna,13,False
+CO-000788,Ember Capital 788 Ltd,FAKE-ELB-339570,Elbany,46,False
+CO-000789,Lumen Capital 789 Ltd,FAKE-CAS-914735,Castren,9,False
+CO-000790,Harbor Ventures 790 Ltd,FAKE-CAS-602947,Castren,9,False
+CO-000791,Juniper Holdings 791 Ltd,FAKE-NOR-651423,Norvia,9,False
+CO-000792,Pinnacle Holdings 792 Ltd,FAKE-NOR-688837,Norvia,27,False
+CO-000793,Falcon Capital 793 Ltd,FAKE-CAS-858641,Castren,27,False
+CO-000794,Juniper Capital 794 Ltd,FAKE-ELB-063094,Elbany,5,False
+CO-000795,Pinnacle Holdings 795 Ltd,FAKE-NOR-563803,Norvia,5,False
+CO-000796,Northfield Holdings 796 Ltd,FAKE-DUN-474910,Dunmark,5,False
+CO-000797,Pinnacle Capital 797 Ltd,FAKE-NOR-110964,Norvia,24,False
+CO-000798,Kestrel Capital 798 Ltd,FAKE-ORS-987830,Orsova,24,False
+CO-000799,Delta Holdings 799 Ltd,FAKE-NOR-012694,Norvia,11,False
+CO-000800,Harbor Holdings 800 Ltd,FAKE-DUN-772710,Dunmark,11,False
+CO-000801,Meridian Ventures 801 Ltd,FAKE-CAS-069612,Castren,11,False
+CO-000802,Cedar Investments 802 Ltd,FAKE-ELB-622920,Elbany,24,False
+CO-000803,Kestrel Partners 803 Ltd,FAKE-ORS-384954,Orsova,20,False
+CO-000804,Orchid Holdings 804 Ltd,FAKE-ORS-752316,Orsova,20,False
+CO-000805,Cedar Holdings 805 Ltd,FAKE-DUN-408068,Dunmark,20,False
+CO-000806,Meridian Capital 806 Ltd,FAKE-VEL-156933,Veluna,20,False
+CO-000807,Alder Investments 807 Ltd,FAKE-CAS-970502,Castren,20,False
+CO-000808,Orchid Capital 808 Ltd,FAKE-CAS-946723,Castren,29,False
+CO-000809,Granite Capital 809 Ltd,FAKE-CAS-582913,Castren,7,False
+CO-000810,Juniper Holdings 810 Ltd,FAKE-CAS-620205,Castren,25,False
+CO-000811,Bright Capital 811 Ltd,FAKE-ELB-428932,Elbany,25,False
+CO-000812,Northfield Holdings 812 Ltd,FAKE-VEL-311060,Veluna,25,False
+CO-000813,Meridian Ventures 813 Ltd,FAKE-ORS-422095,Orsova,46,False
+CO-000814,Ivory Partners 814 Ltd,FAKE-ELB-867536,Elbany,46,False
+CO-000815,Kestrel Holdings 815 Ltd,FAKE-NOR-686471,Norvia,46,False
+CO-000816,Pinnacle Capital 816 Ltd,FAKE-ORS-344988,Orsova,37,False
+CO-000817,Bright Investments 817 Ltd,FAKE-CAS-847905,Castren,37,False
+CO-000818,Falcon Ventures 818 Ltd,FAKE-DUN-618390,Dunmark,10,False
+CO-000819,Delta Partners 819 Ltd,FAKE-DUN-798094,Dunmark,10,False
+CO-000820,Orchid Holdings 820 Ltd,FAKE-DUN-790982,Dunmark,12,False
+CO-000821,Juniper Ventures 821 Ltd,FAKE-NOR-742040,Norvia,12,False
+CO-000822,Harbor Investments 822 Ltd,FAKE-ELB-441026,Elbany,12,False
+CO-000823,Lumen Ventures 823 Ltd,FAKE-CAS-699069,Castren,38,False
+CO-000824,Lumen Investments 824 Ltd,FAKE-NOR-596673,Norvia,4,False
+CO-000825,Ember Holdings 825 Ltd,FAKE-ELB-190273,Elbany,4,False
+CO-000826,Northfield Holdings 826 Ltd,FAKE-VEL-479464,Veluna,15,False
+CO-000827,Bright Partners 827 Ltd,FAKE-ORS-408486,Orsova,15,False
+CO-000828,Falcon Holdings 828 Ltd,FAKE-NOR-495972,Norvia,15,False
+CO-000829,Northfield Partners 829 Ltd,FAKE-ORS-753631,Orsova,15,False
+CO-000830,Pinnacle Ventures 830 Ltd,FAKE-DUN-933363,Dunmark,15,False
+CO-000831,Granite Partners 831 Ltd,FAKE-DUN-870913,Dunmark,36,False
+CO-000832,Ember Investments 832 Ltd,FAKE-NOR-180716,Norvia,36,False
+CO-000833,Pinnacle Investments 833 Ltd,FAKE-ORS-710550,Orsova,36,False
+CO-000834,Granite Holdings 834 Ltd,FAKE-ELB-956535,Elbany,41,False
+CO-000835,Bright Partners 835 Ltd,FAKE-ORS-440574,Orsova,41,False
+CO-000836,Kestrel Holdings 836 Ltd,FAKE-CAS-568269,Castren,41,False
+CO-000837,Harbor Ventures 837 Ltd,FAKE-DUN-526212,Dunmark,17,False
+CO-000838,Ember Holdings 838 Ltd,FAKE-NOR-828316,Norvia,46,False
+CO-000839,Delta Holdings 839 Ltd,FAKE-ELB-795779,Elbany,12,False
+CO-000840,Falcon Ventures 840 Ltd,FAKE-DUN-358507,Dunmark,12,False
+CO-000841,Orchid Holdings 841 Ltd,FAKE-ELB-640381,Elbany,12,False
+CO-000842,Harbor Partners 842 Ltd,FAKE-VEL-018188,Veluna,12,False
+CO-000843,Ember Ventures 843 Ltd,FAKE-CAS-973261,Castren,23,False
+CO-000844,Kestrel Holdings 844 Ltd,FAKE-CAS-350048,Castren,23,False
+CO-000845,Juniper Capital 845 Ltd,FAKE-CAS-911154,Castren,21,False
+CO-000846,Northfield Ventures 846 Ltd,FAKE-ORS-855067,Orsova,21,False
+CO-000847,Meridian Partners 847 Ltd,FAKE-DUN-138537,Dunmark,28,False
+CO-000848,Lumen Investments 848 Ltd,FAKE-DUN-397068,Dunmark,52,False
+CO-000849,Cedar Holdings 849 Ltd,FAKE-ORS-409701,Orsova,52,False
+CO-000850,Ivory Investments 850 Ltd,FAKE-ORS-985253,Orsova,52,False
+CO-000851,Orchid Capital 851 Ltd,FAKE-DUN-275300,Dunmark,50,False
+CO-000852,Alder Investments 852 Ltd,FAKE-CAS-501192,Castren,50,False
+CO-000853,Kestrel Capital 853 Ltd,FAKE-DUN-611766,Dunmark,50,False
+CO-000854,Harbor Capital 854 Ltd,FAKE-VEL-335921,Veluna,50,False
+CO-000855,Meridian Investments 855 Ltd,FAKE-DUN-457060,Dunmark,50,False
+CO-000856,Delta Investments 856 Ltd,FAKE-VEL-340361,Veluna,50,False
+CO-000857,Northfield Holdings 857 Ltd,FAKE-VEL-332243,Veluna,50,False
+CO-000858,Granite Holdings 858 Ltd,FAKE-NOR-297496,Norvia,6,False
+CO-000859,Cedar Holdings 859 Ltd,FAKE-CAS-005449,Castren,6,False
+CO-000860,Lumen Ventures 860 Ltd,FAKE-ORS-945295,Orsova,6,False
+CO-000861,Juniper Investments 861 Ltd,FAKE-CAS-331041,Castren,6,False
+CO-000862,Falcon Partners 862 Ltd,FAKE-NOR-280151,Norvia,6,False
+CO-000863,Alder Capital 863 Ltd,FAKE-NOR-996122,Norvia,43,False
+CO-000864,Delta Holdings 864 Ltd,FAKE-CAS-124552,Castren,43,False
+CO-000865,Harbor Partners 865 Ltd,FAKE-DUN-460526,Dunmark,43,False
+CO-000866,Lumen Holdings 866 Ltd,FAKE-ORS-241163,Orsova,25,False
+CO-000867,Northfield Partners 867 Ltd,FAKE-ORS-821296,Orsova,25,False
+CO-000868,Juniper Holdings 868 Ltd,FAKE-CAS-459339,Castren,25,False
+CO-000869,Granite Holdings 869 Ltd,FAKE-ORS-768439,Orsova,30,False
+CO-000870,Juniper Capital 870 Ltd,FAKE-VEL-719658,Veluna,7,False
+CO-000871,Kestrel Partners 871 Ltd,FAKE-NOR-276644,Norvia,7,False
+CO-000872,Ember Capital 872 Ltd,FAKE-VEL-881441,Veluna,35,False
+CO-000873,Lumen Holdings 873 Ltd,FAKE-ELB-060001,Elbany,35,False
+CO-000874,Lumen Capital 874 Ltd,FAKE-DUN-389095,Dunmark,35,False
+CO-000875,Falcon Holdings 875 Ltd,FAKE-VEL-597842,Veluna,35,False
+CO-000876,Kestrel Ventures 876 Ltd,FAKE-VEL-096391,Veluna,12,False
+CO-000877,Northfield Investments 877 Ltd,FAKE-VEL-509961,Veluna,12,False
+CO-000878,Lumen Holdings 878 Ltd,FAKE-NOR-248121,Norvia,12,False
+CO-000879,Juniper Ventures 879 Ltd,FAKE-NOR-876261,Norvia,12,False
+CO-000880,Falcon Investments 880 Ltd,FAKE-CAS-955165,Castren,12,False
+CO-000881,Bright Holdings 881 Ltd,FAKE-CAS-306308,Castren,47,False
+CO-000882,Pinnacle Holdings 882 Ltd,FAKE-ORS-135062,Orsova,47,False
+CO-000883,Granite Partners 883 Ltd,FAKE-ELB-320704,Elbany,47,False
+CO-000884,Meridian Investments 884 Ltd,FAKE-ORS-327411,Orsova,21,False
+CO-000885,Granite Ventures 885 Ltd,FAKE-DUN-291861,Dunmark,21,False
+CO-000886,Falcon Capital 886 Ltd,FAKE-NOR-296868,Norvia,21,False
+CO-000887,Northfield Capital 887 Ltd,FAKE-DUN-807117,Dunmark,46,False
+CO-000888,Lumen Partners 888 Ltd,FAKE-ORS-479997,Orsova,46,False
+CO-000889,Juniper Investments 889 Ltd,FAKE-ELB-423520,Elbany,46,False
+CO-000890,Lumen Holdings 890 Ltd,FAKE-NOR-159145,Norvia,46,False
+CO-000891,Northfield Partners 891 Ltd,FAKE-CAS-037918,Castren,46,False
+CO-000892,Juniper Ventures 892 Ltd,FAKE-ORS-561169,Orsova,49,False
+CO-000893,Meridian Investments 893 Ltd,FAKE-ORS-954637,Orsova,49,False
+CO-000894,Harbor Partners 894 Ltd,FAKE-NOR-390980,Norvia,49,False
+CO-000895,Delta Holdings 895 Ltd,FAKE-DUN-091827,Dunmark,49,False
+CO-000896,Kestrel Investments 896 Ltd,FAKE-ORS-303451,Orsova,49,False
+CO-000897,Falcon Capital 897 Ltd,FAKE-CAS-542718,Castren,31,False
+CO-000898,Meridian Holdings 898 Ltd,FAKE-ELB-883065,Elbany,31,False
+CO-000899,Ember Capital 899 Ltd,FAKE-NOR-447016,Norvia,31,False
+CO-000900,Meridian Holdings 900 Ltd,FAKE-ELB-476082,Elbany,3,False
+CO-000901,Ember Capital 901 Ltd,FAKE-NOR-981962,Norvia,3,False
+CO-000902,Juniper Investments 902 Ltd,FAKE-CAS-506420,Castren,3,False
+CO-000903,Bright Ventures 903 Ltd,FAKE-VEL-561373,Veluna,28,False
+CO-000904,Orchid Capital 904 Ltd,FAKE-CAS-942964,Castren,28,False
+CO-000905,Juniper Capital 905 Ltd,FAKE-ORS-845668,Orsova,16,False
+CO-000906,Lumen Investments 906 Ltd,FAKE-CAS-304848,Castren,32,False
+CO-000907,Juniper Ventures 907 Ltd,FAKE-CAS-637532,Castren,32,False
+CO-000908,Ember Ventures 908 Ltd,FAKE-NOR-680499,Norvia,32,False
+CO-000909,Alder Partners 909 Ltd,FAKE-DUN-528962,Dunmark,10,False
+CO-000910,Juniper Holdings 910 Ltd,FAKE-CAS-145349,Castren,10,False
+CO-000911,Ember Capital 911 Ltd,FAKE-DUN-710420,Dunmark,10,False
+CO-000912,Alder Ventures 912 Ltd,FAKE-VEL-034355,Veluna,10,False
+CO-000913,Kestrel Partners 913 Ltd,FAKE-DUN-295414,Dunmark,10,False
+CO-000914,Alder Partners 914 Ltd,FAKE-CAS-441763,Castren,10,False
+CO-000915,Alder Capital 915 Ltd,FAKE-DUN-252197,Dunmark,26,False
+CO-000916,Harbor Capital 916 Ltd,FAKE-CAS-660516,Castren,41,False
+CO-000917,Lumen Ventures 917 Ltd,FAKE-NOR-010207,Norvia,41,False
+CO-000918,Northfield Partners 918 Ltd,FAKE-ELB-944888,Elbany,23,False
+CO-000919,Orchid Investments 919 Ltd,FAKE-CAS-991616,Castren,23,False
+CO-000920,Granite Ventures 920 Ltd,FAKE-DUN-160453,Dunmark,23,False
+CO-000921,Orchid Capital 921 Ltd,FAKE-CAS-999153,Castren,23,False
+CO-000922,Northfield Partners 922 Ltd,FAKE-CAS-138058,Castren,23,False
+CO-000923,Bright Partners 923 Ltd,FAKE-DUN-978652,Dunmark,28,False
+CO-000924,Lumen Investments 924 Ltd,FAKE-ELB-092092,Elbany,28,False
+CO-000925,Pinnacle Partners 925 Ltd,FAKE-VEL-198516,Veluna,28,False
+CO-000926,Granite Investments 926 Ltd,FAKE-VEL-774803,Veluna,20,False
+CO-000927,Alder Partners 927 Ltd,FAKE-CAS-410544,Castren,17,False
+CO-000928,Lumen Capital 928 Ltd,FAKE-ELB-549505,Elbany,31,False
+CO-000929,Lumen Holdings 929 Ltd,FAKE-DUN-968005,Dunmark,31,False
+CO-000930,Ivory Ventures 930 Ltd,FAKE-NOR-379491,Norvia,31,False
+CO-000931,Juniper Ventures 931 Ltd,FAKE-DUN-076584,Dunmark,31,False
+CO-000932,Cedar Capital 932 Ltd,FAKE-CAS-518711,Castren,31,False
+CO-000933,Northfield Capital 933 Ltd,FAKE-CAS-491454,Castren,52,False
+CO-000934,Meridian Ventures 934 Ltd,FAKE-DUN-301627,Dunmark,52,False
+CO-000935,Harbor Capital 935 Ltd,FAKE-DUN-307254,Dunmark,24,False
+CO-000936,Meridian Ventures 936 Ltd,FAKE-VEL-507407,Veluna,24,False
+CO-000937,Alder Investments 937 Ltd,FAKE-CAS-124042,Castren,24,False
+CO-000938,Ember Holdings 938 Ltd,FAKE-VEL-497711,Veluna,24,False
+CO-000939,Ember Investments 939 Ltd,FAKE-ELB-144632,Elbany,16,False
+CO-000940,Ember Holdings 940 Ltd,FAKE-NOR-671690,Norvia,16,False
+CO-000941,Meridian Capital 941 Ltd,FAKE-VEL-987440,Veluna,16,False
+CO-000942,Northfield Ventures 942 Ltd,FAKE-ELB-016559,Elbany,16,False
+CO-000943,Harbor Holdings 943 Ltd,FAKE-VEL-668051,Veluna,16,False
+CO-000944,Granite Ventures 944 Ltd,FAKE-DUN-591635,Dunmark,34,False
+CO-000945,Pinnacle Capital 945 Ltd,FAKE-DUN-000072,Dunmark,19,False
+CO-000946,Ember Holdings 946 Ltd,FAKE-CAS-528687,Castren,19,False
+CO-000947,Ember Holdings 947 Ltd,FAKE-ELB-792995,Elbany,52,False
+CO-000948,Northfield Capital 948 Ltd,FAKE-DUN-587712,Dunmark,52,False
+CO-000949,Harbor Holdings 949 Ltd,FAKE-VEL-619564,Veluna,23,False
+CO-000950,Harbor Ventures 950 Ltd,FAKE-ORS-622445,Orsova,33,False
+CO-000951,Bright Holdings 951 Ltd,FAKE-ELB-125074,Elbany,33,False
