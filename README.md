@@ -52,7 +52,7 @@ streamlit run dashboard.py         # dashboard in the browser (Ctrl+C to stop)
 python -m pytest                   # 58 unit tests 
 ```
 
-Extra tools: `peek_key.py` (examples of one flag type), `dob_breakdown.py`, `run_rules_tuning.py` and `run_rules_tuning_cv.py` (tuning experiments).
+Extra tools: peek_key.py, dob_breakdown.py, run_rules_tuning.py (an in-sample tuning experiment).
 
 The same seed in `config/config.yaml` always gives the same data. After changing the data or settings, rerun the steps and press R in the dashboard.
 
@@ -162,7 +162,7 @@ Every alert has a plain-language reason. The `evaluation/` code is the only code
 
 | Flag | Planted | Alerts | Correct | Recall | Precision |
 |---|---|---|---|---|---|
-| Sanctions match | 48 | 78 | 46 | 0.958 | 0.590 |
+| Sanctions match | 48 | 75 | 46 | 0.938 | 0.600 |
 | Hidden owner | 40 | 22 | 22 | 0.550 | 1.000 |
 | Document mismatch | 32 | 32 | 32 | 1.000 | 1.000 |
 | High-risk location | 28 | 28 | 28 | 1.000 | 1.000 |
