@@ -29,6 +29,13 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+First build the test datasets:
+
+```
+foreach ($s in 101..105) { python generate.py --seed $s --out "runs/seed$s" }
+```
+
+
 ## Run
 
 Run these in order. Each step needs the one before it.
@@ -40,7 +47,7 @@ python run_name_screening.py       # name threshold sweep
 python run_ownership_tracing.py    # tracing depth sweep
 python run_validation_report.py    # alert queue, injected vs detected, error taxonomy, evasion check
 python run_ml_comparison.py        # machine learning against the rules
-python run_fair_comparison.py      # same-strictness comparison on sanctions
+python run_holdout_evaluation.py   # settings chosen on seed 42, tested on runs/seed101 to seed105
 streamlit run dashboard.py         # dashboard in the browser (Ctrl+C to stop)
 python -m pytest                   # 58 unit tests 
 ```
