@@ -167,6 +167,19 @@ with tab_sweep:
                      "lookalike_false_alarms", "other_false_alarms"])
         st.altair_chart(curve, use_container_width=True)
 
+        rule_options = sorted(sweep["rule"].unique())
+        chosen_rule = st.selectbox("Show recall and precision for", rule_options,
+                                   index=len(rule_options) - 1)
+        one_rule = (sweep[sweep["rule"] == chosen_rule]
+                    .melt(id_vars="threshold", value_vars=["recall", "precision"],
+                          var_name="measure", value_name="value"))
+        trend = alt.Chart(one_rule).mark_line(point=True).encode(
+            x=alt.X("threshold:Q", title="Name threshold"),
+            y=alt.Y("value:Q", title=None, scale=alt.Scale(domain=[0, 1])),
+            color=alt.Color("measure:N", title=None),
+            tooltip=["threshold", "measure", "value"])
+        st.altair_chart(trend, use_container_width=True)
+
         pick = st.slider("Name threshold", int(sweep["threshold"].min()),
                          int(sweep["threshold"].max()), settings.NAME_THRESHOLD)
         at = sweep[sweep["threshold"] == pick][
@@ -214,6 +227,21 @@ with tab_evasion:
              f"({evasion.get('untraceable_alerts_total', 0)} clients in all).")
 
 with tab_chain:
+    depth = optional_csv("depth_sweep.csv")
+    if depth is not None:
+        st.subheader("How deep must the screener look?")
+        depth_line = alt.Chart(depth).mark_line(point=True).encode(
+            x=alt.X("depth_cap:Q", title="Tracing depth cap (links followed)",
+                    axis=alt.Axis(tickMinStep=1)),
+            y=alt.Y("recall:Q", title="Hidden owners found (recall)",
+                    scale=alt.Scale(domain=[0, 1])),
+            tooltip=["depth_cap", "caught", "recall"])
+        agreed = alt.Chart(pd.DataFrame({"x": [settings.DEPTH_CAP]})).mark_rule(
+            strokeDash=[5, 5], color="red").encode(x="x:Q")
+        st.altair_chart(depth_line + agreed, use_container_width=True)
+        st.caption("Dashed line: the agreed depth of 4. A chain is found only if the cap "
+                   "reaches its depth.")
+        
     st.subheader("Ownership chain above a client")
     interesting = alerts[alerts["flag_type"].isin(
         ["hidden_owner", "high_risk_location", "untraceable_structure"])]["company_id"].unique()

@@ -6,6 +6,8 @@ from evaluation.ownership_metrics import (
     recall_by_phase, recall_within_depth)
 from screener.data import load_data
 from screener.ownership_trace import build_graph, hidden_owner_alerts
+from pathlib import Path
+
 
 THRESHOLD = 25       # ownership threshold from public guidance
 AGREED_DEPTH = 4     # agreed tracing depth
@@ -24,6 +26,9 @@ for cap in range(1, 9):
 
 print("OVERALL, by tracing depth cap")
 print(pd.DataFrame(rows).round(3).to_string(index=False))
+
+Path("outputs").mkdir(exist_ok=True)
+pd.DataFrame(rows).to_csv("outputs/depth_sweep.csv", index=False)
 
 print("\nHIDDEN-OWNER RECALL by planted chain depth (rows) and depth cap (columns)")
 print(pd.DataFrame(by_depth).round(2).to_string())

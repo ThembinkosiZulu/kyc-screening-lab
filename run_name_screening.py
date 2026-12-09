@@ -14,6 +14,7 @@ setups = {"shared": normalise_name}
 rules = {
     "A name only": (rule_a, range(30, 101)),
     "B name + DOB": (rule_b, range(30, 91)),
+    "B tuned (DOB step 25)": (lambda ns, t: rule_b(ns, t, 25), range(30, 91)),
 }
 
 results = {}
